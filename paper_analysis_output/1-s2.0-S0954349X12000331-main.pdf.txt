@@ -1,0 +1,149 @@
+Structural Change and Economic Dynamics 23 (2012) 300– 312
+Contents lists available at SciVerse ScienceDirect
+Structural Change and Economic Dynamics
+j ourna l ho me pag e: www.elsevier.com/locate/sced
+Institutions, human capital, and growth: The institutional mechanism
+Joilson Diasa, Edinaldo Tebaldib,∗
+aDepartment of Economics, Universidade Estadual de Maringá, Maringá, PR 87020-900, Brazil
+bDepartment of Economics, Bryant University, 1150 Douglas Pike, H-229, Smithfield, RI 02864, USA
+a r t i c l e i n f o
+Article history:
+Received 22 August 2011
+Received in revised form 13 February 2012
+Accepted 20 April 2012
+Available online 27 April 2012
+JEL classification:
+O43
+O11
+Keywords:
+Economic growth
+Human
+a
+capital
+Institutions
+b s t r a c t
+This paper contributes to the debate on the relationship between human capital, insti-
+tutions, and economic growth. The paper first develops a micro-foundation model linking
+institutions to human capital. The advantage of our modeling strategy is that the human cap-
+ital accumulation function is derived from an endogenous process. The theoretical model
+shows that improvements in the quality of institutions foster human capital accumula-
+tion, decrease income inequality and change the historical development path. The paper
+uses cross-country panel data from 1965 to 2005 to test some of the model’s propositions
+and finds that deep structures or structural institutions –which are very persistent and
+rooted on the historical development path of an economy – affect long-term economic
+performance, while political institutions are uncorrelated with productivity and long-term
+economic growth. The empirical estimates also show that growth of physical and human
+capital –instead of levels – determines long-run economic growth.
+© 2012 Elsevier B.V. All rights reserved.
+1. Introduction
+The literature examining the importance of institu-
+tions as a major driver of economic development can be
+traced as far back as Smith (1776, chap. VII), but has only
+gained prominence in the mainstream economic literature
+recently (e.g. Wolf et al., 1955; North and Thomas, 1973;
+North, 1990; Hall and Jones, 1999; Rodrik, 2000; Rodrik
+et al., 2004; Acemoglu et al., 2001, 2003, 2005a,c). How-
+ever, the links through which institutions impact income,
+technological change and factor accumulation, particu-
+larly human capital, is still the subject of an ongoing
+debate (Engerman and Sokoloff, 2002; Glaeser et al., 2004;
+Acemoglu et al., 2005b; Castelló-Climent, 2008; Tebaldi
+and Elmslie, 2008, 2013; Coe et al., 2009).
+This study fits within the literature that examines
+how human capital, institutions and economic growth
+are related, and is motivated by a controversy on how
+∗ Corresponding author. Tel.: +1 401 232 6901; fax: +1 401 232 3901.
+E-mail addresses: jdias@uem.br (J. Dias), etebaldi@bryant.edu
+(E.
+institutions
+Tebaldi).
+and human capital are interconnected. Lipset
+(1960) argues that human capital accumulation con-
+tributes to shape efficient policies, less violence and more
+political stability. Consistent with this view, Glaeser et al.
+(2004, p. 282) provides empirical evidence that human
+capital positively affects political institutions and, there-
+fore, fosters economic growth. Castelló-Climent (2008)
+also finds evidence that an educational improvement
+experienced by the majority of the population influences
+democracy via both implementation and sustainability
+of democracies. Contrary to these ideas, Acemoglu et al.
+(2005b) show that the effect of education on democracy
+disappears when country heterogeneity is accounted for.
+Moreover, they also find that there is no significant effect
+from education on other measures of political institutions.
+Acemoglu et al. (2003, 2005c) suggest that the institutional
+arrangement is the key determinant of the joint evolution
+of economic and political developments.1
+1 “Our main argument is that in institutionally weak societies, elites
+and politicians will find various ways of expropriating different segments
+of the society, ranging from macroeconomic to various macroeconomic
+0954-349X/$ – see front matter© 2012 Elsevier B.V. All rights reserved.
+http://dx.doi.org/10.1016/j.strueco.2012.04.003
+J. Dias, E. Tebaldi / Structural Change and Economic Dynamics 23 (2012) 300– 312 301
+This paper provides a bridge between these views in the
+sense that human capital and institutions are interrelated
+in producing the foundations for long run economic devel-
+opment; therefore, we provide a more elaborated model
+that enlightens this long run process. In particular, this
+paper develops a micro-foundation model linking insti-
+tutions to human capital. The advantage of our modeling
+strategy is that the human capital accumulation function is
+derived from an endogenous process. However, the human
+capital accumulation process does not occur automatically;
+it comes from a decision that weights the intertemporal
+rewards from the accumulation of human capital against its
+costs. Institutions play a crucial role in this process as they
+affect the rate of return to education. Institutions that pro-
+vide a well-functioning human capital market increase the
+return to education, thus stimulating human capital accu-
+mulation. Therefore, the amount of human capital available
+in the economy depends on the quality of institutions. Since
+the productivity of an economy depends on the accumula-
+tion of human capital, economic development is linked to
+the quality of the institutions.
+This paper uses system GMM estimates to examine
+the model and shows that institutions positively affect
+economic growth. Moreover, controlling for institutional
+quality, this paper finds evidence that the accumulation
+of both physical and human capital plays an important
+role in explaining economic growth. The empirical esti-
+mates show that growth of physical and human capital –
+instead of levels – determines long-run economic growth.
+The empirical findings, together with the theory developed
+in the paper, support the view that human capital accumu-
+lation and institutions are jointly determined, thus creating
+a historical development path.
+The rest of the paper is organized as follows: Section
+2 presents the literature review, which discusses different
+views of the role of institutions on economic development
+and emphasizes what type of institution is most conducive
+to economic development. Section 3 develops an economic
+model that shows how institutions operate at a micro-level
+in the economy. Section 4 presents an econometric analy-
+sis that uses cross-country panel data from 1965 to 2005
+to test some of the model’s propositions. Section 5 summa-
+rizes the paper’s findings.
+2. Literature review
+Most economists recognize the importance of institu-
+tions for economic development. However, establishing
+the linkages through what institutions operate still poses
+policies. It is the presence of this type of expropriation and the power
+struggle to control the state to take advantage of the resulting rents that
+underlie bad macroeconomic outcomes and volatility. A logical implica-
+tion of this view is a seesaw effect: if the elites are prevented from using
+one particular instrument, as long as institutional weaknesses remain, a
+likely outcome is that they will pursue their objectives using other instru-
+ments.” Acemoglu et al. (2003, p.54). Acemoglu et al. (2005b) find evidence
+that “property rights institutions have a major influence on long-run eco-
+nomic growth, investment, and financial development, while contracting
+institutions appear to affect the form of financial intermediation but have
+a more limited impact on growth, investment, and the total amount of
+credit in the economy (p.
+significant
+988).”
+challenges to the profession. For instance, well-
+known growth models, including Lucas (1988) and Romer
+(1990), do not explicitly model institutions, but offer only
+a general framework that allows for making conjectures
+regarding how institutions operate. More p

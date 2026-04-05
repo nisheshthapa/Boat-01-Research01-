@@ -1,0 +1,151 @@
+11:44:41
+6202
+rpA
+20
+,uhT
+:nO
+19.552.052.061
+:PI
+)tseug(
+tseuG
+.gro.sweiverlaunna.www
+morf
+dedaolnwoD
+EC17_Art30_Kaur ARjats.cls July24,2025 12:0
+Annual Review of Economics
+Labor Markets in
+Developing Countries
+Emily Breza1,3,4 and Supreet Kaur2,3,4
+1DepartmentofEconomics,HarvardUniversity,Cambridge,Massachusetts,USA
+2DepartmentofEconomics,UniversityofCalifornia,Berkeley,California,USA;
+email:supreet@berkeley.edu
+3NationalBureauofEconomicResearch,Cambridge,Massachusetts,USA
+4AbdulLatifJameelPovertyActionLab(J-PAL),Cambridge,Massachusetts,USA
+Annu.Rev.Econ.2025.17:747–76 Keywords
+FirstpublishedasaReviewinAdvanceon unemployment,self-employment,returnstohumancapital,
+June17,2025
+search-and-matchingfrictions,laborsupply
+TheAnnualReviewofEconomicsisonlineat
+economics.annualreviews.org Abstract
+https://doi.org/10.1146/annurev-economics- Theprocessofdevelopmentisaccompaniedbymarkedchangesinthestruc-
+091124-051650
+ture of the labor market. We lay out a broad set of stylized features that
+Copyright©2025bytheauthor(s).Thisworkis distinguishlabormarketsindevelopingcountriesfromthoseinrichercoun-
+licensedunderaCreativeCommonsAttribution4.0
+tries.Weorganizeourreviewaroundoneparticularlystrikingdifference:In
+InternationalLicense,whichpermitsunrestricted
+use,distribution,andreproductioninanymedium, poor countries,working-age individuals are employed in wage work only
+providedtheoriginalauthorandsourcearecredited. 20–50% of the time. There is evidence that this low wage employment
+Seecreditlinesofimagesorotherthird-party
+reflects high levels of involuntary unemployment (often masked by self-
+materialinthisarticleforlicenseinformation.
+employment)alongwithfrictionssuchaswagerigidity,marketpower,and
+JELcodes:E24,J22,J23,J31,J63,J64,O15,O17
+search-and-matchingfrictions.Atthesametime,thereisgrowingdocumen-
+tation that workers prefer self-employment or unemployment to many of
+thewagejobsthatareavailabletothem,especiallylow-skillworkinthefor-
+mal sector.We offer evidence on several ways in which poverty itself can
+dampen labor supply,so that low labor supply may be an outcome of un-
+derdevelopment.Throughout our review,we highlight three core aspects
+ofpoverty—missingmarkets,theimportanceofsocialties,andinstitutional
+irregularity—thatarerelevantforunderstandinghowlabormarketschange
+inresponseto,andhelpfacilitate,theprocessofdevelopment.
+747
+11:44:41
+6202
+rpA
+20
+,uhT
+:nO
+19.552.052.061
+:PI
+)tseug(
+tseuG
+.gro.sweiverlaunna.www
+morf
+dedaolnwoD
+EC17_Art30_Kaur ARjats.cls July24,2025 12:0
+1.INTRODUCTION
+The process of development does not entail only a change in wealth. Economic development
+hashistoricallybeenaccompaniedbychangesinthestructureofthelabormarket.Theseinclude
+changesinhumancapitallevelsandinthedistributionofoccupationsandsectors.Theyalsoentail
+substantialchangesinhowlaborisorganizedinproduction—forexample,atransitionfromsmall
+firmswithasingleowner-workertolargeones,fromself-employmenttowageemployment,and
+fromirregularcasualworktoformaljobs.
+Labormarketsarekeytothestudyofdevelopmentbecauseoftheircentralityforbothwelfare
+andoutput.Laborisbyfarthemostabundantresourceofpeopleinpoverty.Itiswhattheydraw
+on for earnings and for consumption smoothing in the face of shocks.Labor is also by far the
+largestfactorinputintoproductioninpoorcountries.Forthesereasons,theearliestdevelopment
+literatureputlabormarketsfrontandcenterintheoriesofdevelopmentandgrowth(e.g.,Lewis
+1954,Harris&Todaro1970).
+Wereviewtheliteratureonlabormarketsindevelopingcountries,withanemphasisonre-
+search from the last 10 years.We discuss three aspects of developing country settings that are
+inherentlytiedtopovertyandthatweviewasparticularlyconsequentialforlabormarketfunction-
+ing:missingmarkets,theimportanceofsocialties,andthevolatilityandinstitutionalirregularity
+facedbyindividualsintheirdailylives.Inourview,thesefeaturesareimportantforunderstanding
+whylabormarketsindevelopingcountriesmaybehavedifferentlyfromthoseinrichersettings.
+Werefertothesefeatureswheninterpretingevidencethroughoutourreview.
+Labormarketsinpoorcountriesdiffermarkedlyfromthoseinrichercountries.Wepresent
+a broad set of characteristics that distinguish developing country labor markets.We argue that
+manyofthesefeaturesremainunderexploredintheliterature.
+Wethenhighlightoneparticularlystarkpattern:Inpoorcountries,therearestrikinglylow
+levelsofwageemploymentandhighlevelsofself-employment.Forexample,inagivenmonth,
+individualsareemployedinwageworkononly20–50%ofdays.Howshouldweinterpretthelow
+rateofwageemployment?
+We organize our review around three possible categories of explanations. First, low wage
+employment may reflect high levels of involuntary unemployment—indicating the presence of
+substantiallabormarketfrictions.Wearguethatthereisevidenceforinvoluntaryunemployment,
+whichcanbelinkedtowagerigidity,marketpower,socialredistribution,andsearch-and-matching
+frictions.
+Second,lowwageemploymentmaystemfromashortageofskilledworkersduetolowhuman
+capitallevels.Whilethereisadearthofevidenceonthelabormarketreturnsofschooling,the
+limitedevidenceonhumancapitalinvestmentslikevocationaltraininglargelyfailstofindlarge
+returns.However,itisunclearwhetherthisreflectsalackofreturnstosuchinvestmentsorthe
+lowqualityofexistingprograms.
+Third,low wage employment may reflect low levels of labor supply to wage work because
+workersfindexistingjobsundesirable.Agrowingnumberofstudiesfindevidencethatworkers
+donotwantthejobsavailabletothem,especiallyformallow-skilledjobssuchasfactorywork.We
+arguethatatleastsomeofthislowlaborsupplyisitselfaconsequenceoftheconditionsassociated
+withpoverty—complicatingitsinterpretationasvoluntaryunemployment.Wereviewevidence
+onfactorssuchassocialcomplementaritiesinlaborsupplyandtheimpactsofvolatilityandnorms
+onsupplylevels.Thisresearchleavesopenthepossibilityofmultipleequilibriainaggregatelabor
+supplylevels.
+Finally, we assess the evidence on the consumption smoothing role of labor markets. The
+evidence indicates that wages or earning capacities often fall when the marginal utility of
+748 Breza (cid:15) Kaur
+11:44:41
+6202
+rpA
+20
+,uhT
+:nO
+19.552.052.061
+:PI
+)tseug(
+tseuG
+.gro.sweiverlaunna.www
+morf
+dedaolnwoD
+EC17_Art30_Kaur ARjats.cls July24,2025 12:0
+consumption is highest. This highlights how missing markets in other domains impact labor
+marketbehavior,withpotentiallyworryingimplicationsforwelfare.
+Theliteratureonlabormarketsindevelopingcountriesisvast.Inthisreview,werestrictto
+workthatisinherentlyaboutlabormarketfunctioningindevelopingcountries.Consequently,a
+richbodyofexcellentpapersthataresetinalow-incomecountrysettingbutprimarilytestgeneral
+ideasfromotherliteratures—suchaslabor,personnel,orbehavioraleconomics—arenotcovered
+indetail.Inaddition,wefocusonprivatesectoremploymentanddonotcoverbroadliteratures
+indevelopmentandpoliticaleconomythatexamineworkersinthepublicsector(seeFinanetal.
+2017foranexcellentreview).Finally,thechangesinthelabormarketthatareassociatedwiththe
+developmentprocessmaybeinhibitedbymanyotherfactors—suchascapitalconstraintsamong
+firms,technology innovation,and government capacity (see,e.g.,Gollin & Kaboski 2023).We
+view these other factors as extremely important. Examining how such factors interact with or
+influencelabormarketfunctioningisaninterestingandunderstudiedareaofresearch.
+Ourreviewproceedsasfollows.WebegininSection2withthegoalsofwell-functioninglabor
+markets.InSection3weintroducethethreefeaturesofunderdevelopmentthatareparticularly
+relevantforunderstandingthelabormarket.Ourpresentationofstylizedfactsfromdeveloping
+countrylabormarkets,chieflythelowlevelsofwageemployment,isinSection4.Wethenturn
+tothethreepotentialexplanationsforlowwageemployment.First,Sections5and6explorethe
+ideathatsomeofthelowemploymentmaybeinvoluntaryandcausedbymarketfrictions.Second,
+Section 7 investigates the extent to which low levels of human capital might explain this fact.
+Third,Sections8and9examinelaborsupplyasanexplanationanditslinkwiththeconditionsof
+underdevelopment.TheconsumptionsmoothingroleoflabormarketsisdiscussedinSection

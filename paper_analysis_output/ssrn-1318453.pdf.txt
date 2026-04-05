@@ -1,0 +1,121 @@
+Human Capital, Technology Adoption
+and Development∗
+A. Kerem Co¸sar†
+The Pennsylvania State University.
+January 26, 2009
+Abstract
+This paper presents a model of development in which skilled labor
+is an input in technology adoption. The model combines Nelson and
+Phelps (1966) type technology dynamics with a growth model in which
+intermediate goods are used to produce a final good. The intermedi-
+ate good producers hire skilled labor to increase their productivity by
+adopting techniques from an exogenously evolving stock of world knowl-
+edge. I solve for the stationary equilibrium and derive analytic expres-
+sions for steady state income level and wage premium. In a quantitative
+exercise, I calibrate the model and compare its predictions with data.
+The model successfully accounts for cross-country income differences and
+within-country wage premia on skilled labor. These results strengthen
+the idea that different types of human capital perform separate tasks and
+should not be aggregated into a single stock of human capital in develop-
+ment accounting exercises. The availability of skilled labor is potentially
+much more important for development than such aggregative exercises
+have so far suggested.
+JEL Classification: O33, O41
+Keywords: TotalFactorProductivity,HumanCapital,TechnologyAdop-
+tion.
+∗I am grateful to Andr´es Rodr´ıguez-Clare for his continuous support and guidance. I
+also would like to thank to Ed Green, Nezih Guner, Alexander Monge-Naranjo, Barry Ickes,
+StephenParente,NeilWallaceandRuilinZhouwhosecommentsandsuggestionscontributed
+substantially to this paper. All remaining errors are mine.
+†DepartmentofEconomics,ThePennsylvaniaStateUniversity,UniversityPark,PA16802.
+E-mail: cosar@psu.edu.
+1 Introduction
+As it is well-known in growth literature, productivity differences explain a sig-
+nificant part of the variation observed in cross-country income distribution.1 A
+major determinant of productivity is the set of technologies available to firms in
+a country. The model presented here demonstrates that productivity differences
+may arise as a result of differences in skilled labor endowments which facilitate
+the adoption of technologies from an exogenously available set.
+The idea that a link exists between technology adoption and human capital
+is not new. The line of thought initiated by Nelson and Phelps (1966) suggests
+that the role of human capital in development may go beyond its role as a
+mere factor of production. In this approach, human capital, in general, and
+education, in particular, help people to perceive, evaluate and implement new
+production techniques and inputs.
+Empiricalliteraturesupportsthisapproach. Usingaggregatedata,Benhabib
+and Spiegel (1997, 2005) as well as Papageorgiou (2003) find that specifying
+human capital as a determinant of productivity level, instead of using it as an
+input in the production function, gives better results in growth regressions. On
+amicro-level, Domset.al. (1997)showthatplantswithahighershareofworkers
+in skilled occupational categories or with higher educational levels use a greater
+number of advanced technologies. Foster and Rosenzweig (1995) document
+that in the wake of the “Green Revolution” period in India, the profitability of
+adopting new high-yield seed varieties and chemical fertilizers is increasing in
+the education level of farmers.
+Human capital may affect technological diffusion through various channels.2
+One channel is international trade which makes the transfer of embodied tech-
+nology possible. Caselli and Coleman (2001), and Caselli and Wilson (2004)
+demonstrate that the amount of embodied technology in imported capital goods
+is positively related to the level of educational attainment. Another avenue is
+foreign direct investment. Xu (2000) demonstrates that the level of human
+capital is a key factor in explaining the level of technology diffusion from multi-
+national companies to their host countries. Trade in ideas, as reflected by
+international patenting and licensing, constitutes yet another channel through
+1NotablepapersdocumentingthesourcesofincomedifferencesareKlenowandRodr´ıguez-
+Clare (1997), Hall and Jones (1997) and Caselli (2005).
+2For a survey of international technology diffusion, see Keller (2004).
+1
+whichtechnologyflowsacrossborders. UsingpatentingdataofOECDcountries,
+Eaton and Kortum (1999) estimate a model of bilateral diffusion of knowledge.
+According to their findings, human capital of the receiving country, measured as
+average years of schooling, has a significant positive impact on patenting after
+controlling for the degree of intellectual property protection, cost of patenting
+and research intensity.
+The theoretical contribution of the paper is to embed the Nelson and Phelps
+(1966) idea into a general equilibrium model. A homogenous final good is
+produced competitively by combining unskilled labor with intermediate goods.
+The producers of intermediate varieties operate with a constant returns to scale
+technology employing capital only. The productivity of an intermediate variety
+is a product characteristic that affects its contribution to the production of
+the final good. A technology adoption function describes how skilled labor
+helps firms to augment their productivity levels by adopting techniques from
+an exogenously growing world knowledge stock. The demand for a variety is
+increasing in its productivity in the final good production. Hence, intermediate
+good producers have an incentive to hire skilled labor by paying them out of
+the positive operating profits. Skilled labor share of the workforce is the key
+exogenous variable in my model.
+I show the existence of a stationary equilibrium and derive analytical expres-
+sions for the steady state income level and wage premium. I calibrate the model
+and undertake a quantitative exercise to evaluate its success in explaining cross-
+and within-country income differences. The key parameter of the technology
+adoption function, the curvature of skilled labor, is calibrated to the US wage
+premium. Using these parameters, I predict income levels and wage premia for
+a group of countries.
+Asatheoryofdevelopment,themodeldoesagoodjobinreplicatingpatterns
+of cross-country income levels by generating large productivity differences. The
+model simultaneously generates within-country income differences in the form
+of a wage premium for skilled labor. For a subset of countries with available
+data, themodelperformsreasonablywellinfittingthewagepremiadataaswell.
+The main quantitative contribution of the paper is the ability to simultaneously
+account for cross- and within country income differences.
+This paper does not address the endogenous formation of skills. The ques-
+tion I am trying to answer is simply how far we can go in explaining income
+2
+dispersion through observed skilled labor endowments. Recent models of en-
+dogenous skill formation include Manuelli and Seshadri (2005) and Erosa et. al.
+(2007)
+Relation to the Literature This paper contributes to the literature that
+seeks to explain how countries benefit from an ever expanding technology fron-
+tier. Griffith et.al. (2004), Howitt (2000), Klenow and Rodr´ıguez-Clare (2005),
+and Parente and Prescott (1994), among others, are contributions in this line.
+All these papers emphasize the role of physical investment and formal research
+and development (R&D) expenditures in augmenting firm-level productivity.
+The model presented here takes a different approach. It argues that whereas
+many R&D activities are geared towards product innovation, certain process
+innovations on the factory floor or the introduction of new inputs to the pro-
+duction process do not necessarily involve formal R&D activities. To quote R.J.
+Gordon who is reporting on anectodal evidence from his visits to six US plants
+in various industries,
+Clearly, much of the effort directed at productivity improvement we
+witnessed was not being achieved within any kind of formal R&D
+activity, but could be classified 

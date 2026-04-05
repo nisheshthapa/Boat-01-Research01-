@@ -1,0 +1,6 @@
+Limited Life Expectancy, Human Capital and Health Investments
+Emily Oster
+Ira Shoulson
+E. Ray Dorsey
+Abstract
+Human capital theory predicts that life expectancy will impact human capital attainment. We estimate this relationship using variation in life expectancy driven by Huntington disease, an inherited neurological disorder. We compare investments for individuals who have ex-ante identical risks of HD but differ in disease realization. Individuals with the HD mutation complete less education and job training. The elasticity of demand for college attendance with respect to life expectancy is around 1.0. We relate this to cross-country and over-time differences in education. We use smoking and cancer screening data to test the corollary that health capital responds to life expectancy.

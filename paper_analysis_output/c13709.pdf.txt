@@ -1,0 +1,118 @@
+This PDF is a selec(cid:415)on from a published volume from the Na(cid:415)onal
+Bureau of Economic Research
+Volume Title: Educa(cid:415)on, Skills, and Technical Change: Implica(cid:415)ons
+for Future US GDP Growth
+Volume Authors/Editors: Charles R. Hulten and Valerie A. Ramey,
+editors
+Volume Publisher: University of Chicago Press
+Volume ISBNs: 978‐0‐226‐56780‐8 (cloth); 978‐0‐226‐56794‐5
+(electronic); 0‐226‐56780‐X (cloth)
+Volume URL: h(cid:425)p://www.nber.org/books/hult‐12
+Conference Date: October 16‐17, 2015
+Publica(cid:415)on Date: December 2018
+Chapter Title: Online Postsecondary Educa(cid:415)on and Labor
+Produc(cid:415)vity
+Chapter Author(s): Caroline M. Hoxby
+Chapter URL: h(cid:425)p://www.nber.org/chapters/c13709
+Chapter pages in book: (p. 401 – 460)
+11
+Online Postsecondary Education
+and Labor Productivity
+Caroline M. Hoxby
+11.1 The Promise and Possible Perils of Online Postsecondary Education
+Could the availability of online postsecondary education substantially
+raise human capital and labor productivity in the United States and around
+the world? Online educational platforms potentially make postsecondary
+education available to people who, owing to their locations or time con-
+straints, might otherwise lack access. Because the cost structure of online
+education diff ers from that of in- person education (online education is
+thought to have low marginal costs), the productivity (causal improvement
+in outcomes per dollar spent) of online schools could be high even if they did
+not improve students’ outcomes more than in-p erson schools. Also, online
+platforms lend themselves to certain types of education, such as computer
+programming and technical design, where interacting with a computer is
+naturally an important part of the learning process. This suggests that online
+Caroline M. Hoxby is the Scott and Donya Bommer Professor in Economics at Stanford
+University and a research associate and director of the Economics of Education Program at
+the National Bureau of Economic Research.
+The opinions expressed in this chapter are those of the author alone and do not necessarily
+represent the views of the US Internal Revenue Service or the US Department of the Treasury.
+This work is a component of a larger project examining the eff ects of federal tax expenditures
+and on-b udget expenditures related to higher education. The computations in this chapter
+were produced incidentally in the process of the Hoxby (2018) study, which relies on selected,
+deidentifi ed data accessed through contract TIR- NO- 12- P- 00378 and TIR- NO- 15- P- 00059
+with the Statistics of Income Division at the US Internal Revenue Service. The author grate-
+fully acknowledges the help of Barry W. Johnson, Michael Weber, and Brian G. Raub of the
+Statistics of Income Division, Internal Revenue Service. The author is grateful for suggestions
+and very useful comments from her discussant, Nora Gordon, and from Katherine Abraham,
+John Bound, David Deming, Charles Hulten, Jennifer Hunt, Valerie Ramey, and conference
+participants. For acknowledgments, sources of research support, and disclosure of the author’s
+material fi nancial relationships, if any, please see http:// www .nber .org /chapters /c13709 .ack.
+401
+You are reading copyrighted material published by University of Chicago Press.
+Unauthorized posting, copying, or distributing of this work except as permitted under
+U.S. copyright law is illegal and injures the author and publisher.
+402 Caroline M. Hoxby
+platforms might disproportionately expand the availability of education that
+trains people for technical, rapidly growing industries that routinely com-
+plain that they are unable to fi nd a suffi cient number of workers with the
+skills they require. Such hopeful views of online education are refl ected in
+quotations like the following: “For those who believe that higher education
+should be personalized, inexpensive, as accessible to working mothers as it
+is to third-g eneration Yalies, and geared toward helping students acquire
+skills that employers actually desire, utopia is on the horizon.”1
+On the other hand, the fl exibility and paucity of face-t o-f ace contact
+inherent in online education may mean that only highly self- disciplined stu-
+dents learn well on such platforms. These may not be the people who tend to
+enroll in online education. Indeed, online education is controversial among
+policymakers, especially federal ones, because the sector’s students generate
+a disproportionate share of defaults on and repayment issues with student
+loans.2 They also account for a disproportionate share of tax expenditures on
+tuition and fees (see below).3 Moreover, in federal undercover investigations
+and audits, online postsecondary institutions have been disproportionately
+found engaging in deceptive marketing, fraud, academic dishonesty, low
+course- grading standards, and other violations of education regulations.4
+In short, online postsecondary education may be a windfall for taxpayers
+and the economy more broadly: an inexpensive way for people to acquire
+the cutting- edge skills they need to be productive. Online students may earn
+returns disproportionate to their opportunity costs and direct schooling
+costs. Alternatively, online postsecondary education may be a liability for
+taxpayers and the economy: it may be a sector that takes funds from the
+federal taxpayers and students but that generates insuffi cient skills to repay
+those takings.
+The fi rst step in understanding whether online postsecondary education is
+a windfall or a liability is determining its return on investment (ROI) based
+on earnings. This is the primary goal of this study. Because proponents of
+online education also argue, however, that it enables people to reallocate
+themselves from slow- growing, obsolescent industries to fast- growing indus-
+tries with rising labor productivity, this study also investigates direct evi-
+dence for that argument. Such reallocation could benefi t all workers through
+general equilibrium eff ects. Thus, we are justifi ed in looking for evidence
+1. Beato (2014); emphasis added. His article emphasizes online courses that give students
+computer-related skills such as “Building a Search Engine,” “Programming a Robotic Car,”
+and “HTML5 Game Development.” Clayton Christensen has made something of a career of
+arguing that online education will have low costs, generate instructional innovation, engage
+students with technology, and disproportionately fulfi ll employers’ needs for cutting-edge skills.
+See, for instance, Christensen and Eyring (2011) and Christensen and Horn (2013). See also
+Waldrop (2013).
+2. See Looney and Yannelis (2015).
+3. Author’s calculations. See below.
+4. United States General Accountability Offi ce (2010, 2011).
+You are reading copyrighted material published by University of Chicago Press.
+Unauthorized posting, copying, or distributing of this work except as permitted under
+U.S. copyright law is illegal and injures the author and publisher.
+Online Postsecondary Education and Labor Productivity 403
+of reallocation, not merely evidence of increases in online students’ own
+postenrollment earnings.
+To achieve these goals, this study analyzes longitudinal data on nearly
+every person who engaged substantially in online postsecondary educa-
+tion between 1999 and 2011. These are ideal data for estimating ROIs and
+studying labor reallocation. As a result, this study is a good complement
+to (though not a good substitute for) previous studies of online education,
+which have often focused on a small number of online courses or a single
+provider of online education.5 Such studies help us understand what hap-
+pens in an online class, whereas this study should help us test broad theories
+about online education and help us evaluate its contribution to the economy.
+The remainder proceeds as follows. In section 11.2, I defi ne online post-
+secondary education and describe its explosive growth since 2005. The data
+are described in s

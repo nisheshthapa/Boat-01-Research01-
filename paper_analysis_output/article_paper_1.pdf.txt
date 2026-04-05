@@ -1,0 +1,116 @@
+Stoyanov, Andrey; Zubanov, Nick
+Working Paper
+Skill Complementarity in Production Technology: New
+Empirical Evidence and Implications
+IZA Discussion Papers, No. 12433
+Provided in Cooperation with:
+IZA Network @ LISER, Luxembourg Institute of Socio-Economic Research (LISER)
+Suggested Citation: Stoyanov, Andrey; Zubanov, Nick (2019) : Skill Complementarity in Production
+Technology: New Empirical Evidence and Implications, IZA Discussion Papers, No. 12433, Institute
+of Labor Economics (IZA), Bonn
+This Version is available at:
+https://hdl.handle.net/10419/202779
+Standard-Nutzungsbedingungen: Terms of use:
+Die Dokumente auf EconStor dürfen zu eigenen wissenschaftlichen Documents in EconStor may be saved and copied for your personal
+Zwecken und zum Privatgebrauch gespeichert und kopiert werden. and scholarly purposes.
+Sie dürfen die Dokumente nicht für öffentliche oder kommerzielle You are not to copy documents for public or commercial purposes, to
+Zwecke vervielfältigen, öffentlich ausstellen, öffentlich zugänglich exhibit the documents publicly, to make them publicly available on the
+machen, vertreiben oder anderweitig nutzen. internet, or to distribute or otherwise use the documents in public.
+Sofern die Verfasser die Dokumente unter Open-Content-Lizenzen If the documents have been made available under an Open Content
+(insbesondere CC-Lizenzen) zur Verfügung gestellt haben sollten, Licence (especially Creative Commons Licences), you may exercise
+gelten abweichend von diesen Nutzungsbedingungen die in der dort further usage rights as specified in the indicated licence.
+genannten Lizenz gewährten Nutzungsrechte.
+DISCUSSION PAPER SERIES
+IZA DP No. 12433
+Skill Complementarity in Production
+Technology: New Empirical Evidence and
+Implications
+Andrey Stoyanov
+Nikolay Zubanov
+JUNE 2019
+DISCUSSION PAPER SERIES
+IZA DP No. 12433
+Skill Complementarity in Production
+Technology: New Empirical Evidence and
+Implications
+Andrey Stoyanov
+York University
+Nikolay Zubanov
+University of Konstanz and IZA
+JUNE 2019
+Any opinions expressed in this paper are those of the author(s) and not those of IZA. Research published in this series may
+include views on policy, but IZA takes no institutional policy positions. The IZA research network is committed to the IZA
+Guiding Principles of Research Integrity.
+The IZA Institute of Labor Economics is an independent economic research institute that conducts research in labor economics
+and offers evidence-based policy advice on labor market issues. Supported by the Deutsche Post Foundation, IZA runs the
+world’s largest network of economists, whose research aims to provide answers to the global labor market challenges of our
+time. Our key objective is to build bridges between academic research, policymakers and society.
+IZA Discussion Papers often represent preliminary work and are circulated to encourage discussion. Citation of such a paper
+should account for its provisional character. A revised version may be available directly from the author.
+ISSN: 2365-9793
+IZA – Institute of Labor Economics
+Schaumburg-Lippe-Straße 5–9 Phone: +49-228-3894-0
+53113 Bonn, Germany Email: publications@iza.org www.iza.org
+IZA DP No. 12433 JUNE 2019
+ABSTRACT
+Skill Complementarity in Production
+Technology: New Empirical Evidence and
+Implications
+Matched worker-firm data from Danish manufacturing reveal that 1) industries differ
+in within-firm worker skill dispersion, and 2) the correlation between within-firm skill
+dispersion and productivity is positive in industries with higher average skill dispersion. We
+argue that these patterns are a manifestation of technological differences across industries:
+firms in the “skill complementarity” industries profit from hiring workers of similar skill
+level, whereas firms in the “skill substitutability” industries benefit from hiring workers
+of different skill levels. An empirical method we devise produces a robust classification
+of industries into the distinct complementarity and substitutability groups. Our study
+unveils hitherto unnoticed technological heterogeneity between industries within the same
+economy, and demonstrates its importance. Specifically, we show through simulations on
+a simple general equilibrium model that failing to take technological heterogeneity into
+account results in large prediction errors.
+JEL Classification: D24, D58, J2
+Keywords: skill dispersion, complementarity, production technology,
+firm productivity
+Corresponding author:
+Nikolay Zubanov
+Department of Economics
+University of Konstanz
+Universitätsstrasse 10
+78464 Konstanz
+Germany
+E-mail: nick.zubanov@uni-konstanz.de
+1 Introduction
+It is now well known that worker wages differ within firms, even controlling for observed worker characteristics
+(Lazear and Shaw, 2009; Skans, Edin and Holmund, 2009), and that inter-firm differences in within-firm wage
+dispersion (WFWD) are persistent (Iranzo, Schivardi and Tosetti, 2008). As wages are fundamentally deter-
+mined by skill level, why do firms systematically differ in the skill mix of the workers they employ? Empirical
+studies on the relationship between WFWD and firm performance report diverging results. Some studies find
+a positive link (Iranzo, Schivardi and Tosetti, 2008; Lee, Lev and Yeo, 2008; Lallemand, Plasman and Rycx,
+2009; Arranz-Aperte, 2014), others negative (Grund and Westergaard-Nielsen, 2008), yet other studies find a
+curvilinear relationship (Mahy, Rycx and Volral, 2011b) or non-robust, weak or no significant relationship at
+all (Hunnes, 2009; Liu, Tsou and Wang, 2010), and some find that the WFWD-performance link is moderated
+by firms’ personnel policies and institutional environment (Jirjahn and Kraft, 2007; Mahy, Rycx and Volral,
+2011a).
+Inthispaper,weproposethattheperformanceeffectsofworkerskilldispersionareindeedheterogeneousand,
+in particular, depend on the production technology a firm operates. We present empirical evidence supporting
+this proposition and illustrate its economic implications with policy simulations. Our study is motivated by
+observing differences in WFWD between industries in the Danish manufacturing sector over the period 1995-
+2007. In some industries, such as transportation equipment, office machinery and chemical products, the
+industry-average WFWD conditional on age, experience, education and occupation is relatively small, about a
+third of the average wage. In others, such as publishing and printing or apparel, the industry average WFWD
+is close to half of the average wage. Overall, a simple analysis of variance reveals that industry-level factors
+account for 37% of the observed variation in WFWD.
+WearguethatonereasonforthevariationinWFWDbyindustryistechnologicaldifferencesintermsofthe
+degreeofcomplementaritybetweencontributionsofworkersofdifferentskilllevels. Ourargumentdrawsonthe
+conceptsofcomplementarityandsubstitutability(cf.MilgromandRoberts,1990,p. 516): twoproductioninputs
+are complements/substitutes/neutral to each other if the marginal product of one increases/decreases/stays
+constant with the level of the other. Holding the average skill level constant, the marginal product of a higher-
+skill worker is impaired by the lower skill of the other workers in the same firm if the production technology
+featuresskillcomplementarity. Conversely,inafirmoperatingunderskillsubstitutability,themarginalproduct
+of labor of high-skill workers decreases with the skill level of the other workers. Therefore, holding the total
+laborcostsfixed,firmsoperatingin“complementarity”industrieswouldgainfromemployingworkersofsimilar
+skilllevel,towhomtheywouldpaysimilarwages,whereasfirmsinthe“substitutability”industrieswouldprofit
+from skill differences between the workers. Differences in WFWD by industry would then reflect the optimal
+staffing choices in terms of workforce skill composition given the prevailing production technology.
+Consistently with the above argument, we observe in our data a positive correlation between WFWD and
+totalfactorproductivity(TFP)inindus

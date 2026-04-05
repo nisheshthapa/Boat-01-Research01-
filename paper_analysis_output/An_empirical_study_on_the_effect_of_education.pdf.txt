@@ -1,0 +1,118 @@
+Journal of Governance and Regulation / Volume 11, Issue 2, Special Issue, 2022
+AN EMPIRICAL STUDY ON THE EFFECT
+OF EDUCATION ON LABOR
+PRODUCTIVITY
+* ** ***
+Sohail Magableh , Mustafa Alalawneh , Usama Alqalawi
+* Corresponding author, Department of Economics, Yarmouk University, Irbid, Jordan
+Contact details: Department of Economics, Yarmouk University, P. O. Box 566, 21163 Irbid, Jordan
+** School of Economics and Management, Khazar University, Baku, Azerbaijan
+*** Department of Economics, The Hashemite University, Zarqa, Jordan
+Abstract
+How to cite this paper: Magableh, S.,
+Alalawneh, M., & Alqalawi, U. (2022).
+An empirical study on the effect of education
+on labor productivity [Special issue]. Journal
+of Governance & Regulation, 11(2), 301–308.
+https://doi.org/10.22495/jgrv11i2siart9
+Copyright
+301
+© 2022 The Authors
+This work is licensed under a Creative
+Commons Attribution 4.0 International
+License (CC BY 4.0).
+https://creativecommons.org/licenses/by/
+4.0/
+ISSN Print: 2220-9352
+ISSN Online: 2306-6784
+Received: 23.12.2021
+Accepted:
+This study investigates the effect of education on labor
+productivity using data from the Jordanian economy. Jordan has
+the world’s second-highest share of refugees in comparison to its
+population. This fact outlines the main challenges facing efforts to
+provide quality education to Jordanian citizens and refugees. This
+study shed light on the obstacles and challenges facing education
+in Jordan to serve as a wake-up call for decision-makers. The study
+employs the autoregressive distributed lag (ARDL) model bounds
+testing procedure developed by Pesaran, Shin, and Smith (2001),
+using data ranging from 1984 to 2018. The results showed that in
+the long run, education has a positive and statistically significant
+effect on labor productivity. Inversely, in the short run, education
+has a negative and statistically significant effect on labor
+productivity. The estimation results indicate that a 1% increase in
+education in the long run increases labor productivity by 1.15%,
+19.05.2022 and a 1% increase in education in the short run decreases labor
+productivity by 1.25%. In addition, the study found that both labor
+JEL Classification: E24, F21, I25, I28, J01,
+share of capital and foreign direct investment (FDI), have a positive
+J08, J24
+DOI: 10.22495/jgrv11i2siart9 and significant effect on labor productivity. The study concluded
+with several recommendations.
+Keywords: Education, Average Labor Productivity, Foreign Direct
+Investment, Education Index, Jordan
+Authors’ individual contribution: Conceptualization — S.M., M.A., and
+U.A.; Methodology — S.M. and M.A.; Writing — Original Draft —
+S.M. and M.A.; Writing — Review & Editing — S.M. and U.A.;
+Supervision — S.M.
+Declaration of conflicting interests: The Authors declare that there is no
+conflict of interest.
+Acknowledgements: The Authors wish to acknowledge the help
+offered by Yarmouk University to provide the needed technical
+support.
+1. INTRODUCTION The Jordanian government confronted these hard
+situations by developing a high-quality human
+Jordan has a clear shortage of natural resources. capital strategy. The strategy recognizes crucial
+Economic growth in Jordan has continued to be involvements needed in young childhood learning,
+sluggish throughout the last decades, and the labor basic and secondary education, career training, and
+market has soaring levels of unemployment and higher education to guarantee Jordan persists to
+modest levels of labor force participation. In maintain its human capital competitive edge.
+addition, the economic impacts of the Syrian refugee As a result, the education system in Jordan has
+crisis and the COVID-19 pandemic have intensified experienced rapid growth in the past few decades,
+these characteristics of the Jordanian economy. although quality concerns remain.
+Journal of Governance and Regulation / Volume 11, Issue 2, Special Issue, 2022
+The question remains: Does education positively other factors affecting capacity development but
+affect the productivity of the Jordanian worker to also for the ability of education to influence
+ensure the required growth and development? Or, the availability of these factors and their interaction
+Does the lack of education in Jordan negatively affect with each other or with the environment by increasing
+the productivity of Jordanians as a result of human abilities to co-exist (to live together), learn to
+the challenges and obstacles it faces? acquire knowledge (to know), learn to apply
+This paper investigates the effect of education knowledge in life (to do), learn what it should be
+on labor productivity in Jordan during the period (to be) (Goncz, Skirke, Kleizen, & Barber, 2007).
+from 1984 to 2018. It is widely accepted that But the profusion of theories on education-
+education, as a key component of human capital, driven productivity is not matched by subsequent
+plays an essential role in individual and economic empirical literature. Empirical studies on how
+prosperity. Education is crucial for individuals to education affects productivity are poorly supported,
+improve their earnings and productivity. inconclusive, and subject to a variety of econometric
+The hypothesis being tested in this paper is biases. Accordingly, most estimates regarding
+that there is a positive relationship between the education productivity nexus and the potential
+education and labor productivity in Jordan during for education-driven productivity gaps are
+the period from 1984 to 2018. The autoregressive inconclusive.
+distributed lag (ARDL) model bounds testing An important aspect of this study is that it is
+procedure developed by Pesaran, Shin, and Smith among a few studies that examined the impact of
+(2001) is used to achieve this goal. education on economic growth in Jordan, using
+The hypothesis of the study is built upon a new methodology to highlight the most important
+the idea that human resources are a measure of challenges and obstacles to quality education and
+a nation’s wealth. It affects the economic and social presenting recommendations to plan and decide for
+life of a country. The human element and its the future. This study is important to Jordan
+efficiency are crucial factors for economic progress. because it aims to promote itself as a country with
+Therefore, it is important to take care of a competitive advantage in the availability of
+the development of human resources in many qualified human capital, increasing the demand for
+aspects; the first aspect is the economic aspect Jordanian labor abroad and enhancing its
+which is represented in qualified and trained human attractiveness to foreign investors.
+resources, the second aspect is the social aspect, The paper is structured as follows. Section 1,
+namely, that education develops the intellectual and the introduction, gives an overview of the subject
+mental abilities of the individual and acquires him and main theme in the research, which is followed
+balanced behavioral patterns and values. The third by a literature review, Section 2, that presents
+important aspect is security, where education and a range of scholars’ thoughts on the subject. After
+vocational training provide educational and work that, brief information about education in Jordan is
+opportunities for a scientific and professional staff provided in Section 3. Section 4 describes the data,
+capable of research, innovation, invention, and the used methodology, and the model. Then, the
+development to make a cultural transition and results are discussed in Section 5. The conclusion of
+technical progress in the various spheres of life of the paper is provided in Section 6.
+society.
+Education and vocational training is an entry 2. LITERATURE REVIEW
+into any development strategy. It is the key that can
+change the world of work and economy, reduce All countries are interested in education
+poverty, and improve the environment and quality development as a major source of economic growth,
+of life. Direct preparati

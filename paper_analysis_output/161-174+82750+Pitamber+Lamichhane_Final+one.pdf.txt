@@ -1,0 +1,110 @@
+Nepal Journal of Multidisciplinary Research (NJMR)
+Vol. 8, No. 4, September 2025. Pages: 161-174
+ISSN: 2645-8470 (Print), ISSN: 2705-4691 (Online)
+DOI: 10.3126/njmr.v8i4.82750
+Capital Formation, Foreign Aid, Human Capital Development
+and Economic Growth in Nepal
+Pitambar Lamichhane
+Shanker Dev Campus, Faculty of Management, Tribhuvan University, Nepal
+lamichhanepr47@gmail.com
+Bashu Dev Dhungel*
+Ratna Rajyalaxmi Campus, Tribhuvan University, Nepal
+bashu.1dhungel@gmail.com
+Purna Man Shrestha
+Central Department, Graduate School of Management, Mid-West University, Nepal
+purnaman.skt@gmail.com
+Corresponding Author*
+Received: July 03, 2025; Revised & Accepted: September 30, 2025
+Copyright: Author(s), (2025)
+This work is licensed under a Creative Commons Attribution-Non Commercial
+4.0 International License.
+Abstract
+Background: Capital formation and foreign aid provide funds for the investment in developing
+countries for infrastructure development and acceleration economic progress. Educated,
+skillful and healthy human capital plays a vital role for the long-run economic development.
+Therefore, this paper aims to investigate the effect of capital formation, foreign aid and human
+capital development on economic growth in Nepal.
+Methods: This study applies ordinary least square modeling based on causal research design
+for the examination of impact of gross fixed capital formation (GFCF), foreign aid such as
+foreign grants (GRANT), foreign debt (DEBT), World Bank debt (WBD) and human capital
+development (HCD) on economic growth. Gross domestic per capita (GDPPC) is considered
+as economic growth and GFCF, GRANT, foreign DEBT, WBD and secondary school
+enrolment as HCD are considered as explanatory variables.
+Results: This study reveals capital formation has dominant role in economic growth and
+Nepalese government needs to focus on sufficient capital formation for the acceleration of rapid
+economic development. This paper explores foreign aid that plays significant role in bridging
+deficit budget and accelerates economic development. Government needs to use foreign aid for
+161
+Nepal Journal of Multidisciplinary Research (NJMR)
+Vol. 8, No. 4, September 2025. Pages: 161-174
+ISSN: 2645-8470 (Print), ISSN: 2705-4691 (Online)
+DOI: 10.3126/njmr.v8i4.82750
+infrastructure development and rapid economic growth. However, secondary school enrolment
+as HCD does not have imperative positive influence because secondary education has
+expanded only in numbers but lack of quality, knowledge, skills to meet job market needs, more
+migration for low skill works and policy weakness of human capital development are the
+reasons of unexpected effect on economic growth in Nepal.
+Conclusion: This study concludes capital formation and foreign aid have leading role for
+economic growth. Nepalese policy makers, government and bureaucrats need to emphasize to
+articulate and implement various policies for formulation of more capital and optimum
+utilization of foreign aid for the rapid acceleration of economic development. Policy maker
+should formulate human capital polity emphasizing in improving education quality,
+knowledge, skills to meet market needs via fostering innovation, integrating digital skills,
+retaining talent human resources to accelerate productivity for rapid economic growth.
+Novelty: The novelty of this paper is integrated approach to examine combined effect of capital
+formation, foreign aid and human capital development on economic growth. This study unifies
+drivers of economic development within a single framework via holistic approach for achieving
+inclusive and sustainable economic development.
+Keywords: Foreign aid, foreign debt, grants, human capital, capital formation
+Introduction
+Investment in private and government sectors is engine of the economic development. Different
+economic and financial factors affect the acceleration of economic growth dynamically and
+proactively (Khan et al. 2022). Investment of any economy is affected by the fixed capital
+formation which leads to stimulate economic development. Capital formation involves for the
+accumulation of physical assets such as infrastructure. A thorough assessment is needed to
+understand whether foreign aid has been effectively used to support infrastructure development
+that drives economic productivity (Cecen et al., 2014). The size of government spending on
+fixed capital plays a significant positive role for the acceleration of economic growth (Al-
+Fawwaz, 2016). Both investments made by the public sector and private entities play a crucial
+and beneficial role in the accumulation of fixed capital, which is essential for driving economic
+development and providing valuable guidance for enhancing growth rates (Bahal et al., 2018).
+Moreover, gross capital formation (GCF), which signifies the aggregate value of a nation's
+investment in physical assets, is positively correlated with economic growth in both the short
+run and the long run, underscoring its role as a crucial factor for ongoing economic
+development (Poku et al., 2022).
+Foreign aid is recognized as an international financial support employed in developing and
+underdeveloped countries to reduce poverty and enhance their economic conditions (Adebayo
+& Kalmaz, 2020; Dutta et al., 2016). The increase in foreign aid (FA) is related with more
+inequality of income of different economies (Younsi et al., 2019). The FA has U-shaped
+association with economic growth (Yiew & Lau, 2018). FA has the inverse long-run effect on
+economic growth for the most of the economies (Mallik, 2008). FA has a significant long-run
+positives association with economic development (Fasanya & Onakoya, 2012). Foreign aid (FA)
+162
+Nepal Journal of Multidisciplinary Research (NJMR)
+Vol. 8, No. 4, September 2025. Pages: 161-174
+ISSN: 2645-8470 (Print), ISSN: 2705-4691 (Online)
+DOI: 10.3126/njmr.v8i4.82750
+includes concessional loans, grants, technology, kind assistance etc. afforded by developed
+countries/partners to the resource-limited economies. It is integrated into national budget that
+managed through treasury and it helps to fill the financial gap for supporting government
+spending. The most portion of deficit budget of Nepal is financed from foreign aid (Ministry of
+Finance, 2023). FA supports various sectors such as infrastructure, healthcare, education,
+governance etc. However, its overall effect on economic growth remains argumentative. Some
+studies highlight a positive link between foreign aid and GDP growth, others argue that foreign
+aid is frequently misallocated, prioritizing for humanitarian and social welfare initiatives rather
+than more productive sectors (Pradhan & Phuyal, 2020; Ray, 2023).
+Human capital plays a vital role for the long-run economic growth. It refers human knowledge,
+skills, health etc. measured by education level, age of population, health indicators etc. Good
+health and education of human directly affect the economic acceleration of any economy in
+long-run. Human capital development is process of gaining knowledge, increasing skills
+(capacity & creativity) and maintaining good health to improve ability of human resource to
+increase productivity for the economic growth. Human capital development (HCD) is the
+expenditure on education, health and enrollment (Hanif & Arshed, 2016). There is positive
+relationship between human capital and economic growth (Camps-Cura, 2016). Population
+growth (proxy for labor force) has no significant effect on GDP growth (Fasanya & Onakoya,
+2012). Labor force inversely influences economic growth both in short and long-runs (Girma,
+2015). Working age population has insignificance influence on economic growth (Tang &
+Bundhoo,2017). Working age population have an adverse effect on economic growth because of
+political instability, migration and brain drain (Paudel & Acharya, 2020).
+The performance of Nepal's economy has been weaker compared to other South Asian
+economies. Throughout the past decade, Nepal’s average GDP growth rate has 

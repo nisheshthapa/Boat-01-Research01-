@@ -1,0 +1,87 @@
+International Education Studies; Vol. 13, No. 1; 2020
+ISSN 1913-9020 E-ISSN 1913-9039
+Published by Canadian Center of Science and Education
+Policy Framework for Education Development in Nepal
+Pramila Neupane1
+1 University Education Center, Gunma University, Japan
+Correspondence: Pramila Neupane, University Education Center, Gunma University, 4-2 Aramaki, Maebashi,
+Gunma, Japan. E-mail: p.neupane@gunma-u.ac.jp
+Received: September 19, 2019 Accepted: October 28, 2019 Online Published: December 30, 2019
+doi:10.5539/ies.v13n1p89 URL: https://doi.org/10.5539/ies.v13n1p89
+Abstract
+This exploration of challenges and barriers to inclusion in Nepal elaborates a conceptual framework for
+education development in a diverse society. As Nepal is a highly diverse, caste-based, multi-ethnic, and
+multi-linguistic society with very low development indicators, the article focuses on barriers to education and
+related issues across different socioeconomic groups. A systematic review of the relevant literature forms the
+basis for the design of a practical approach to education development for this diverse society in light of
+education policy trends in Nepal since 1950. The five proposed steps for education policy formulation and
+implementation include an in-depth analysis of the existing situation and outcome assessments. The proposed
+approach will enable local governance institutions to design and implement pragmatic provisions for education
+development at local level in the context of a new constitution that mandates local government management of
+school education.
+Keywords: barriers to education, diverse society, education policy, educational development framework, Nepal
+1. Introduction
+Nepal’s new constitution created a significant opportunity for education development. School-level education
+now falls under the jurisdiction of municipal government, and the involvement of local government and local
+communities can be expected to deliver better results, as the beneficiaries of education play a central role in
+school management. In a diverse society like Nepal, local government autonomy in managing local activities
+such as school education can promote more effective governance according to local needs and preferences
+(Faguet, 2013). Equally, however, this new responsibility poses challenges for local government, which lacks
+basic knowhow, expertise, and resources. According to Daly (2019), although the government is authorized to
+formulate necessary legislation according to need, the new legislative and regulatory frameworks are inadequate.
+The new highly decentralized state model represents a revolutionary process of transformation, and local and
+central government institutions must simultaneously resolve multiple existing problems. In that context, the
+present paper seeks to develop a conceptual framework that can be of practical use to policymakers and
+education practitioners at local level.
+The conceptual framework elaborated here informs the design of a practical approach to education development
+in a diverse society. Based on a comprehensive review of the related literature and an assessment of education
+policy trends in Nepal, the proposed framework encompasses three domains: (1) socio-cultural and
+developmental diversity; (2) policy formulation and implementation and monitoring of results; and (3) education
+outcomes and socioeconomic development. In the first domain, the framework proposes two steps:
+understanding local socioeconomic conditions and identifying education barriers and prospects. The second
+domain also entails two steps: analyzing education inputs and outputs and aligning these with the Education
+Production Function (Britton & Vignoles, 2017). Finally, in the third domain, analysis of the socioeconomic
+impacts of education clarifies the relationship between education and other development outcomes at local level.
+2. Literature Review
+2.1 Barriers to Education: Global Context
+Barriers to education are multidimensional. The most critical of these dimensions is gender, as significant levels
+of inequality of access and outcome persist between women and men at all levels of education and in every
+country and community (Hyde, 1993; Smock, 1981; Unterhalter, 2008). Of more immediate interest here is that
+this inequality is more pronounced in less developed countries and in less developed communities within those
+89
+ies.ccsenet.org International Education Studies Vol. 13, No. 1; 2020
+countries. Despite the continuous advance of human civilization, women continue to encounter multiple barriers
+to educational attainment (Neupane, 2017), which also include caste/ethnicity, race, religion, disability, income,
+and location (Glewwe & Muralidharan, 2016).
+The numerous benefits of educating girls are widely documented (e.g., Slaughter-Defoe, Addae, & Bell, 2002),
+and there is strong evidence that the most effective pathway for human improvement in underdeveloped areas is
+the schooling of girls and women (R. LeVine, S. LeVine, & Schnell, 2001). Conversely, the failure to educate
+girls is clearly detrimental to the girls themselves, as well as to families, societies, and states. Uneducated girls
+are more likely to be marginalized—less healthy and less skilled, with fewer choices, and ill-prepared to
+participate in the political, social, and economic development of their communities. The children of uneducated,
+marginalized girls are also at higher risk of poverty, infectious disease (e.g., HIV/AIDS), sexual exploitation, and
+violence. Despite growing international awareness and campaigning, some governments appear apathetic
+(LeVine et al., 2001) about positive action to promote the education of girls.
+This gender disparity is embedded in economic, social, and cultural factors that together make access to
+education more challenging for girls (Kays, 2003; Unterhalter, 2005). Even those who are in school also face
+many barriers to quality education, with significant attainment gaps across socioeconomic groups. According to
+UNESCO (2010), 72 countries have huge gender gaps in primary and secondary education; of these, 63
+(including Nepal) have a significant gender gap in secondary education. These disparities are a consequence of
+multiple barriers and ultimately undermine socioeconomic development at national level, as well as individual
+health and prosperity.
+In South Asia, gender discrimination is highly cited as a source of women’s educational disadvantage
+(Bhagavatheeswaran et al., 2016). The region has the largest numbers of out-of-school children: 8.2 million at
+primary level and 23.6 million at secondary level (UNESCO, 2018), and the quality of education is very low, as
+millions of primary school graduates lack foundational literacy and numeracy. The numerous barriers include
+lack of suitable schools, unaffordable fees, unavailability of toilets, and sexual harassment. Along with
+widespread poverty and other economic barriers, early marriage and other deep-rooted sociocultural factors
+continue to undermine gender equality in South Asia, where ethnic fragmentation is more complex than in most
+other regions. For example, India is highly fragmented in terms of religion, culture, and languages (Okediji,
+2005), and the caste system practiced by Hindus, the country’s dominant religious denomination, exacerbates
+ethnic differentiation by creating a social hierarchy (Sengupta & Sarker, 2011). The recent conflict in Indonesia,
+particularly during the post-Suharto regime, has an ethno-religious dimension, as in the conflict between
+Muslims and Christians in places such as Makasar and Ambon (Buttenheim & Nobles, 2009). Similarly high
+levels of ethnic diversity have driven ongoing sociopolitical conflict in China, Vietnam, Thailand, Myanmar, and
+the Philippines (Ekeh & Smith, 2007; Gobrin & Andin, 2002).
+In a review of the relevant literature, Haider (1996) categorized barriers to education into three groups;
+traditional and attitudinal, financial, and infrastructural. Alth

@@ -1,0 +1,130 @@
+Iranian Journal of Management Studies (IJMS) http://ijms.ut.ac.ir/
+Vol. 13, No. 1, Winter 2020 Print ISSN: 2008-7055
+pp. 139-164 Online ISSN: 2345-3745
+Document Type: Research Paper DOI: 10.22059/ijms.2019.280284.673616
+Impact of Human Resource Investment on Labor
+Productivity in Indonesia
+Roziana Baharin1, Rizqon Halal Syah Aji2, Ishak Yussof 1, Nasir Mohd Saukani1
+1. Faculty of Economics & Management, Universiti Kebangsaan Malaysia, Bangi, Malaysia
+2. Faculty of Economics and Business, Syarif Hidayatullah State Islamic University, Jakarta, Indonesia
+(Received: April 30, 2019 ; Revised: August 23, 2019 ; Accepted: September 21, 2019)
+Abstract
+This study examines the impact of human capital on productivity of labor in
+Indonesia, using the ARDL analysis data method. This study uses the variable of
+human capital with a proxy level of labor education, the health status of labor and
+labor productivity. The data used are sourced from World Bank publications in the
+period of 1981-2014. The outputs of the analysis with the method of ARDL show
+that the short-run analyses of primary, secondary, tertiary education variables and
+health variables have a significant positive impact on labor productivity. In contrast,
+the long-run analysis including only primary and secondary educations showed a
+significant positive influence on labor productivity while tertiary education variables
+have a significant negative effect. The labors’ health variable has a positive but not
+significant effect. This shows that the quality of human capital in Indonesia is still a
+problem for labor productivity.
+Keywords
+Human capital, Education, Health, Labor productivity, ARDL.
+ Corresponding Author, Email: roziana.baharin@ukm.edu.my
+140 (IJMS) Vol. 13, No. 1, Winter 2020
+Introduction
+Human capital is a never-exhausted issue experienced by all
+developing countries, including Indonesia. As a country, developing
+Indonesia requires an adequate quality of human resources; of course,
+human resources that are skillful and ready to welcome development
+need standards. If human resources are well-managed, Indonesia will
+become a country full of qualified labor. However, if not, Indonesia
+has to bear a population burden. High-quality labor will increase labor
+productivity and to have a high productivity, workers should have
+high skills and knowledge along with healthy physical and mental
+conditions (Schultz, 1961; Becker, 1962).
+The important factors of human capital include education and health
+conditions. Many economists present the results of their research on
+human capital that said human capital is the key to a nation's economic
+accretion and it is even the key to the success of the development. Two
+aspects of human capital that are often discussed are the education and
+health quality. In the view of contemporary economists such as Schultz
+(1961), Becker (1965) and Uzawa (1965), education and health are
+important aspects in developing human resources.
+According to the economists above, two things encourage the
+workforce to have high productivity. The first is qualified education and
+skills. The second is good physical and mental health of workers, which
+is very influential on the performance of workers in carrying out work
+tasks. The good conditions of workers' health make productivity
+increase. In addition, workers who are equipped with high education
+and skills and have good physical health will easily adapt to new
+technologies, compared to workers who are low educated and
+physically unwell. High productivity will have an impact on wages
+gained by workers to fulfill their personal and family welfare.
+In table 1, the income of workers in Indonesia illustrates the
+productivity of workers in Indonesia. This data comes from the
+publication of the Indonesian Central Bureau of Statistics (BPS). Data are
+classified according to the level of education that matches the definition
+of the World Bank, namely primary, secondary and tertiary. The primary
+definition in the Indonesian context is also called 9-year basic education
+(Elementary School/SD and Middle School/SMP). The secondary level is
+high school (SMA) or equivalents such as Madrasas, vocational schools
+Impact of Human Resource Investment on Labor Productivity in Indonesia 141
+or public schools. The tertiary level is university or equivalents such as a
+diploma or graduate. The data does not mention the classification of
+secondary or high education whether it is vocational or not.
+Table 1. Average hourly wage of a worker in different education groups
+Average hourly wages (Rupiah)
+Education
+Year
+Group
+2015 2016
+<=Elementary School 8,662.10 8,198.60
+Junior High School 7,663.97 9,256.70
+Senior High School 10,849.48 13,441.84
+Graduate 21,574.08 25,073.97
+Source: Central Bereau of Statistics, Indonesia, 2018
+Table 1 provides a simplistic explanation that the hourly average
+income of workers in Indonesia is still categorized as low compared to
+the minimum wage of neighboring countries such as Malaysia, which
+has a minimum wage of 4.2 million rupiahs, equivalent to RM 1200,
+even the Philippines at 3.8 million pesos, equivalent to US $ 256.
+Indonesia strives to develop the human resources’ quality
+continuously by investing in education and health, and continues to focus
+and be consistent in meeting the basic needs of its people such as
+adjusting the costs of education and health to be more affordable to its
+people. In addition, the Indonesian government has also made efforts to
+improve the welfare of its people through social service investments. The
+Figure 1 below shows the government's budget allocation for education,
+health, social protection, and housing and public facilities.
+Conditions of the Indonesian Education Sector
+In Indonesia, the education investment policy as human capital
+investment can be seen as far as the implementation of the mandate of
+the 1945-Constitution’s fourth amendment, which mandates that the
+education budget must be 20% of the state budget. This is to see the
+commitment of the Indonesian government to provide quality
+education. Figure 2 can be examined as a comparison of the
+Government of Indonesia's expenditure on education, compared to the
+total state budget.
+142 (IJMS) Vol. 13, No. 1, Winter 2020
+Fig. 1. Central government expenditures by function (billion rupiahs), 2010-2017
+Note: 1). Government Goods / Services Procurement Policy Agency (LKPP) 2).
+(State Expenditure Budget – amendment (APBN-P)
+Source : Financial Ministry of the Republic of Indonesia, 2018
+Fig. 2. Expenditure on education by trillion rupiahs total government
+expenditure in Indonesia
+Source: Ministry of Finance, Republic of Indonesia, 2018
+Impact of Human Resource Investment on Labor Productivity in Indonesia 143
+Indonesian government’s spending on education is programmed in
+schools without a levy. The school education program without levies
+in Indonesia has been running for 13 years since the policy was
+introduced. The aim of the Indonesian government in implementing
+education policies without levies is to open access to all school-aged
+children to get a good education.
+What are the implications of policy implementations? The Indonesian
+Central Bureau of Statistics defines the Net Enrollment Rate (NER). This
+figure represents the percentage of the population in certain groups of
+age, who are still attending school, to the population in that group.
+According to 2017 Central Bureau of Statistics (BPS), the net enrollment
+rate showed a percentage of 97.14 percent in elementary schools (SD),
+78.30 percent in junior high schools (SMP) and 60.19 percent in high
+schools (SMA) and vocational high schools (SMK).
+It is obviously stated in table 2 below that the Elementary School’s
+NER was 96.37 percent in 2014, 0.77 percent higher than the
+Elementary School’s NER in 2017. Likewise, the 2014 Junior High
+School’s NER was 77.43 percent while it was 78.30 percent in 2017.
+It is seen as an increase of 0.87 percent. However, the 2014 high
+school and vocational high

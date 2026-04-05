@@ -1,0 +1,83 @@
+Heliyon10(2024)e30849
+Contents lists available at ScienceDirect
+Heliyon
+journal homepage: www.cell.com/heliyon
+Research article
+Spatial spillover effects of skilled migration on innovation
+in China
+Xing Gaoa, Jin Zhub,*, He Zhuc, Xingman Zhanga
+aSchool of Economics, Beijing Institute of Technology, Beijing, China
+bDepartment of Real Estate and Construction & Department of Urban Planning and Design & Urban Systems Institute, Faculty of Architecture, The
+University of Hong Kong, Hong Kong SAR, China
+cSchool of Architecture and Urban Planning, Beijing University of Civil Engineering and Architecture, Beijing, China
+A R T I C L E I N F O A B S T R A C T
+Keywords: Despite the importance of interregional skilled migration to regional development, few studies
+Skilled migration have explored its spatial spillover effects and their changes over time. Thus, employing the Spatial
+Innovation Durbin Model, we investigate the presence of regional spillovers of skilled migration at both
+Spatial spillover
+national and sub-national levels in China. Especially, we focus on the regional difference and
+Change
+change in the spatial spillover. Although our results confirm positive spillover effects at the na-
+China
+tional level due to the strong mobility characteristic of skilled migrants, developed regions benefit
+more from spillovers of skilled migration than developing regions, and such effects are divergent
+in different regions over time. Our findings also indicate that changes in spatial spillovers among
+regions are closely associated with the mobility of economic factors in geography. Theoretically,
+by considering the spatial effects of skilled migration on the innovation output of recipient re-
+gions, we extend the labour economics literature into geographical economic agglomeration,
+especially innovation economic geography. Methodologically, we examine the spatial effects at
+both national and sub-national levels, and capture the spatial externalities; we also apply
+Maximum Likelihood estimation to assess the endogeneity issues to understand the mechanisms
+of spillover change over time. The study can be of significance for municipalities in the policy-
+making of attracting talents and promoting regional innovation.
+1. Introduction
+Skilled migration is an important measurement of the diffusion of technology, knowledge or innovation in recipient areas. As
+sources of valuable tacit knowledge, skilled migration mediates local economic actors by creating a contextually enabling environment
+for innovation. The environment is promoted by the externalities linked to human resources capital accumulation [1]. Also, skilled
+individual mobility is usually intertwined with regional inequalities. Therefore, exploring the distribution of skilled individuals and
+spatial effects can evaluate the opportunity equalities in regional development, which is associated with long-term economic growth
+and societal stability. Within the same geographical context, the coexistence from different sources of individual embodied, tacit
+knowledge promotes the localised process of cumulative learning, which would improve innovation capabilities in host regions [2]. In
+this article, skilled migration focuses on the spatiality of regional skilled individuals’ mobility.
+* Corresponding author. Faculty of Architecture, The University of Hong Kong, SAR, Hong Kong, China.
+E-mail address: jinzhu@hku.hk (J. Zhu).
+https://doi.org/10.1016/j.heliyon.2024.e30849
+Received 4 January 2023; Received in revised form 30 April 2024; Accepted 7 May 2024
+Availableonline7May2024
+2405-8440/© 2024 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license
+(http://creativecommons.org/licenses/by/4.0/).
+X. Gao et al. H e l i y o n 10(2024)e30849
+Since the reform and opening-up, China’s remarkable growth is accompanied by the abundant domestic migration [3] but is also
+featured by widening gaps in regional economic development and innovation. In practice, China has implemented subsequent regional
+policies to support the development of Central and West China [4] and introduced some incentives to attract talents in these un-
+derdeveloped regions to counteract economic and innovation inequalities. Nevertheless, the change and the long-term effects of skilled
+migration on innovation capabilities are understudied. Simultaneously, existing studies have recognised that regional inequalities and
+the changes are sensitive to spatial scale [5,6]. After the tax-sharing reform in 1994 and the subsequent economic decentralisation [7],
+local states in China have held substantial power in making local policies to attract skilled migrants and facilitate innovation growth.
+Previous studies have extensively examined the influence of skilled migration on regional growth and the spatial patterns and
+determinants of skilled migration [1,8,9]. While the positive associations between skilled migration and economic growth are
+commonly accepted, whether significant spillover effects exist across regions remains unanswered. Specifically, due to the difference
+in spatial scales, is the effect of skilled migration on innovation at the national level higher than that at the sub-national level? Also,
+have the influences caused by skilled migration extended beyond the limits of a region? To the best knowledge of the authors, scant
+research testified regional spatial spillovers from skilled migration. The reason may be that finding a case where its territory is dis-
+aggregated into some regions with substantial political powers is difficult [10,11]. Moreover, when the spatial patterns and the de-
+terminants of skilled migration are considered, the spatial analysis in the existing studies only focuses on the first-round neighbours
+whose purpose of a specification is linear in the parameters, and the spatial externalities and endogeneity issues are ignored. In
+addition, current studies on spatial effects of skilled migration did not capture multi-level spatial scales, which is important for
+region-specific planning and policy-making.
+This study aims to investigate the presence of regional spillovers of skilled migration at both China’s national and sub-national
+levels. Especially, the study underlines the mobility of skilled migration at different spatial scales and its regional difference in the
+spatial effects. By employing Spatial Durbin Model (SDM), we address the following two questions related to skilled migration
+geographically: (1) Does spatial spillover of skilled migration to regional growth exist across regions; and (2) if yes, how does the
+spillover effect change over time in different regions. Thus the study has the following significances. First, we map the spatiotemporal
+patterns to show the regional difference in skilled migration. Second, we examine the spatial effects and mechanisms of spillovers
+change of skilled migration to regional innovation output, rather than GDP. This helps us deepen the thinking on labour capital ex-
+ternality and agglomeration economy in the literature of innovation economic geography. Currently, the studies focus too much on the
+economic performance of skilled immigrants, from the view of labour economics, and the effects of employment and wages [12,13].
+Few, if any, have explored the internal migration flows and regional innovation performance within the field of economic geography.
+Third, the study not only considers the first round neighbours but also captures the spatial externalities by including spatial autore-
+gressive and spatial error models at both national and sub-national levels, which will offer a more complete and accurate estimation on
+the spillover. In addition, endogeneity issues also will be solved by Maximum Likelihood estimation.
+2. Literature review
+2.1. Skilled migration in China: from urban-rural dual system to “knowledge turn”
+The current studies relatively explore macro level urban-rural dual system and corresponding institutional and governance model

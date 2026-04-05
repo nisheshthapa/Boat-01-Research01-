@@ -1,0 +1,39 @@
+A comparison of career success between graduates of vocational and academic tertiary education
+Uschi Backes-Gellner
+ &
+Regula Geel
+Pages 266-291 | Published online: 18 Feb 2014
+Cite this article
+ 
+https://doi.org/10.1080/03054985.2014.889602
+ 
+Top
+ Full Article
+ Figures & data
+ References
+ Citations
+ Metrics
+ Reprints & Permissions
+Read this article 
+Share
+Abstract
+This paper analyses whether tertiary education of different types, i.e., academic or vocational tertiary education, leads to more or less favourable labour market outcomes. We study the problem for Switzerland, where more than two thirds of the workforce gain vocational secondary degrees and a substantial number go on to a vocational tertiary degree but only a small share gain an academic tertiary degree. As outcome variables, we examine the risk of being unemployed, monthly earnings, and variation in earnings (reflecting financial risk). We study these outcomes at career entry and later stages. Our empirical results reveal that the type of tertiary education has various effects on these outcomes. At career entry, we observe equal unemployment risk but higher average wages and lower financial risk for vocational graduates. At later career stages, we find that these higher average wages disappear and risk of unemployment becomes lower for vocational graduates. Thus, by differentiating the tertiary system into vocational and academic institutions graduates face a variety of valuable options allowing them to self-select into an educational type that best matches their individual preferences.
+Keywords:
+choice of tertiary education
+labour market outcomes
+early and later career success
+academic and vocational tertiary education
+Acknowledgements
+This research is partly funded by the Swiss State Secretariat for Education, Research and Innovation (SERI) through its Leading House on Economics of Education, Firm Behaviour and Training Policies. We thank the participants at the Colloquium on Personnel Economics in Zurich, at the VET Congress in Berne/Zollikofen and in the research seminars at the University of Zurich for helpful comments and suggestions. The data used in this paper from the Swiss Graduate Survey 2000 were collected by the Swiss Federal Statistical Office. The producers of the data do not bear any responsibility for the analysis and interpretation in this paper.
+Notes
+1. Hoogerheide et al. (Citation2010) show that, even in the case of moderate direct effects of family background variables as instruments on the dependent variable, the bias in the results is very small. They argue that the criticism of family background variables as instruments is unjustified and using them is a viable option for solving the endogeneity problem with respect to education.
+2. Pereira & Martins (Citation2001) show that including covariates that represent post-educational decisions results in an underestimation of the impact of education.
+3. For additional information, see Koller & Meffre (Citation2013).
+4. This requirement only applies to vocational tertiary education. The courses of study offered at universities of applied sciences are either full-time, three-year courses or four-year courses if the student studies only part-time (Bonassi & Wolter, Citation2002; SKBF, Citation2010,). The main activity of part-time students is working. Their employers often partly or fully finance their studies, and these students are contractually obligated to remain employed with the firm for a certain period after graduation. As career entry after graduation for part-time and full-time vocational graduates is not comparable, we focus exclusively on full-time students in our analysis.
+5. We use the information at the level of employment to calculate the corresponding full-time salaries of part-time workers. Furthermore, we drop observations with earnings above the 99th percentile or below the 1st percentile for each year to ensure that the results are not driven by outliers.
+6. For ease of interpretation, we transform the resulting variance, dividing it by 1000.
+7. Unfortunately, this calculation is only an approximation, as the survey did not clarify the components of income. We assume, however, that earning a 13th paycheque is not systematically correlated with the type of tertiary education completed but rather with the position of an employee, for which we can control.
+8. Motivation may affect a graduate’s subsequent labour market success (Wenz & Yu, Citation2009). We choose a variable indicating the importance of a new challenge as a desire for personal achievement, measured on a five-point scale. It takes a value of 1 if a new challenge is not at all important and a value of 5 if it is very important. As a result, the higher the value of this variable, the greater the importance of a new challenge and the greater the motivation of the individual.
+9. The experience after graduation variable is categorical in the data. To simplify the interpretation, we assigned midpoints to these categories and treated the variables as continuous (following DiNardo & Pischke, Citation1997).
+10. As IV estimates of returns to education based on family background are systematically higher than corresponding OLS estimates (Card, Citation1999), we only interpret the significance and direction of the IV estimates relative to the OLS full specification. IV estimates are upward-biased, partly because marginal returns to schooling for certain subgroups—particularly disadvantaged groups with low educational outcomes—are higher than the average marginal returns to education in the population as a whole. Furthermore, because all of the F-values in the first stage of our regressions exceed 10, we do not have a weak instruments problem (Yogo, Citation2004).
+11. Approximately a third of all post-secondary students are enrolled in community colleges (Bailey & Berg, Citation2010).

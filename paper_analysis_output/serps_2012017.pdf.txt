@@ -1,0 +1,117 @@
+eprints@whiterose.ac.uk
+https://eprints.whiterose.ac.uk
+Universities of Leeds, Sheffield and York
+Deposited via The University of Sheffield.
+White Rose Research Online URL for this paper:
+https://eprints.whiterose.ac.uk/id/eprint/74398/
+Monograph:
+Cuberes, D. and Teignier, M. (2012) Gender gaps in the labor market and aggregate
+productivity. Working Paper. Department of Economics, University of Sheffield ISSN 1749-
+8368
+2012017
+Reuse
+Items deposited in White Rose Research Online are protected by copyright, with all rights reserved unless
+indicated otherwise. They may be downloaded and/or printed for private study, or other acts as permitted by
+national copyright laws. The publisher or other rights holders may allow further reproduction and re-use of
+the full text version. This is indicated by the licence information on the White Rose Research Online record
+for the item.
+Takedown
+If you consider content in White Rose Research Online to be in breach of UK law, please notify us by
+emailing eprints@whiterose.ac.uk including the URL of the record and the reason for the withdrawal request.
+Sheffield Economic Research Paper Series
+SERP Number: 2012017
+ISSN 1749-8368
+David Cuberes
+Marc Teignier
+Gender Gaps in the Labor Market and Aggregate Productivity
+June 2012
+Department of Economics
+University of Sheffield
+9 Mappin Street
+Sheffield
+S1 4DT
+United Kingdom
+www.shef.ac.uk/economics
+●❡♥❞❡r ●❛♣s ✐♥ t❤❡ ▲❛❜♦r ▼❛r❦❡t ❛♥❞ ❆❣❣r❡❣❛t❡
+Pr♦❞✉❝t✐✈✐t②∗
+❉❛✈✐❞ ❈✉❜❡r❡s† ▼❛r❝ ❚❡✐❣♥✐❡r‡
+❚❤✐s ✈❡rs✐♦♥✿ ❏✉♥❡ ✶✹✱ ✷✵✶✷✳ ❋✐rst ✈❡rs✐♦♥✿ ❆♣r✐❧ ✶✺✱ ✷✵✶✶
+❆❜str❛❝t
+❚❤❡❣❛♣s❜❡t✇❡❡♥♠❛❧❡❛♥❞❢❡♠❛❧❡♦✉t❝♦♠❡s❛♥❞♦♣♣♦rt✉♥✐t✐❡s❛r❡♣r❡s❡♥t✐♥s❡✈❡r❛❧❞✐❢✲
+❢❡r❡♥t❞✐♠❡♥s✐♦♥s❛♥❞♠❛♥②❝♦✉♥tr✐❡s✱❡s♣❡❝✐❛❧❧②✐♥❞❡✈❡❧♦♣✐♥❣♦♥❡s✳ ❚❤❡s❡❣❛♣s❛r❡❧✐❦❡❧②
+t♦r❡s✉❧t ✐♥❧♦✇❡r ❛❣❣r❡❣❛t❡ ♣r♦❞✉❝t✐✈✐t②❜❡❝❛✉s❡♦❢ ❛♥✐♥❡✣❝✐❡♥t✉s❡♦❢ ✇♦♠❡♥ ♣♦t❡♥t✐❛❧✳
+■♥ t❤✐s ♣❛♣❡r ✇❡ ❡①❛♠✐♥❡ t❤❡ q✉❛♥t✐t❛t✐✈❡ ❡✛❡❝ts ♦❢ ❣❡♥❞❡r ❣❛♣s ✐♥ ❡♥tr❡♣r❡♥❡✉rs❤✐♣ ❛♥❞
+❧❛❜♦r ❢♦r❝❡ ♣❛rt✐❝✐♣❛t✐♦♥ ♦♥ ❛❣❣r❡❣❛t❡ ✐♥❝♦♠❡✳ ❚♦ ❞♦ t❤❡ ❛♥❛❧②s✐s✱ ✇❡ ✜rst ♣r❡s❡♥t ❛
+s✐♠♣❧❡ t❤❡♦r❡t✐❝❛❧ ❢r❛♠❡✇♦r❦ ✐❧❧✉str❛t✐♥❣ t❤❡ ♥❡❣❛t✐✈❡ ✐♠♣❛❝t ♦❢ ❣❡♥❞❡r ❣❛♣s ♦♥ r❡s♦✉r❝❡
+❛❧❧♦❝❛t✐♦♥ ❛♥❞ ❛❣❣r❡❣❛t❡ ❧❛❜♦r ♣r♦❞✉❝t✐✈✐t②✳ ❲❡ t❤❡♥ ❝❛❧✐❜r❛t❡ ❛♥❞ s✐♠✉❧❛t❡ t❤❡ ♠♦❞❡❧
+t♦ st✉❞② t❤❡ q✉❛♥t✐t❛t✐✈❡ ❡✛❡❝ts ♦❢ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t②✳ ❲❡ s❤♦✇ t❤❛t ❣❡♥❞❡r ❣❛♣s ✐♥ ❡♥✲
+tr❡♣r❡♥❡✉rs❤✐♣ ❤❛✈❡ ✐♠♣♦rt❛♥t ❡✛❡❝ts ♦♥ ❛❣❣r❡❣❛t❡ ♣r♦❞✉❝t✐✈✐t② ❛♥❞ ❧❛❜♦r ❢♦r❝❡ ❣❡♥❞❡r
+❣❛♣s ♦♥ ✐♥❝♦♠❡ ♣❡r ❝❛♣✐t❛✳ ❙♣❡❝✐✜❝❛❧❧②✱ ♦✉r ♠♦❞❡❧ ♣r❡❞✐❝ts t❤❛t ✐❢ ❛❧❧ ✇♦♠❡♥ ❛r❡ ❡①✲
+❝❧✉❞❡❞ ❢r♦♠ ❡♥tr❡♣r❡♥❡✉rs❤✐♣✱ ❛✈❡r❛❣❡ ♦✉t♣✉t ♣❡r ✇♦r❦❡r ❞r♦♣s ❜② ♠♦r❡ t❤❛♥ ✶✵✪ ❛♥❞
+✇❛❣❡s ❢❛❧❧ ❜② ❡✈❡♥ ♠♦r❡✱ ✇❤✐❧❡ ✐❢ ❛❧❧ ✇♦♠❡♥ ❛r❡ ❡①❝❧✉❞❡❞ ❢r♦♠ t❤❡ ❧❛❜♦r ❢♦r❝❡✱ ✐♥❝♦♠❡
+♣❡r ❝❛♣✐t❛ ❢❛❧❧s ❜② ❛❧♠♦st ✹✵✪✳ ❖✉r ❝r♦ss✲❝♦✉♥tr② ❛♥❛❧②s✐s s❤♦✇s t❤❛t ❣❡♥❞❡r ❣❛♣s ❛♥❞
+✐♥❝♦♠❡ ❧♦ss❡s ❛r❡ q✉✐t❡ s✐♠✐❧❛r ❛❝r♦ss ✐♥❝♦♠❡ ❣r♦✉♣s ❜✉t ❞✐✛❡r ✐♠♣♦rt❛♥t❧② ❛❝r♦ss ❣❡♦✲
+❣r❛♣❤✐❝❛❧ r❡❣✐♦♥s✱ ✇✐t❤ ❛ t♦t❛❧ ✐♥❝♦♠❡ ❧♦ss ♦❢ ✷✼✪ ✐♥ ▼✐❞❞❧❡ ❊❛st ❛♥❞ ◆♦rt❤ ❆❢r✐❝❛✱ ❛
+✷✸✪ ❧♦ss ✐♥ ❙♦✉t❤ ❆s✐❛✱ ❛♥❞ ❛ ❧♦ss ♦❢ ❛r♦✉♥❞ ✶✺✪ ✐♥ t❤❡ r❡st ♦❢ t❤❡ ✇♦r❧❞✳
+❏❊▲ ❝❧❛ss✐✜❝❛t✐♦♥ ♥✉♠❜❡rs✿ ❊✷✱ ❖✹✵✳
+❑❡②✇♦r❞s✿ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t②✱ ❡♥tr❡♣r❡♥❡✉r✐❛❧ t❛❧❡♥t✱ ❢❛❝t♦r ❛❧❧♦❝❛t✐♦♥✱ ❛❣❣r❡❣❛t❡ ♣r♦❞✉❝✲
+t✐✈✐t②✳
+∗Pr❡✈✐♦✉s❧② ❝✐r❝✉❧❛t❡❞ ✉♥❞❡r t❤❡ t✐t❧❡ ✏●❡♥❞❡r ■♥❡q✉❛❧✐t②✱ ❋❛❝t♦r ❆❧❧♦❝❛t✐♦♥✱ ❛♥❞ ❆❣❣r❡❣❛t❡ Pr♦❞✉❝t✐✈✐t②✑✳
+❲❡ t❤❛♥❦ s❡♠✐♥❛r ✇❡ t❤❛♥❦ s❡♠✐♥❛r ♣❛rt✐❝✐♣❛♥ts ❛t ❯♥✐✈❡rs✐t❛t ❞❡ ❇❛r❝❡❧♦♥❛ ❛♥❞ ❯♥✐✈❡rs✐t❛t ❆✉t♦♥♦♠❛ ❞❡
+❇❛r❝❡❧♦♥❛✱ ❛♥❞ t❤❡ ❤❡❧♣❢✉❧ ❝♦♠♠❡♥ts ♦❢ ❑♦st❛s ▼♦✉r❛t✐❞✐s ❛♥❞ P❡t❡r ❲r✐❣❤t✳
+†❉❡♣❛rt♠❡♥t ♦❢ ❊❝♦♥♦♠✐❝s✱ ❯♥✐✈❡rs✐t② ♦❢ ❙❤❡✣❡❧❞✳ ❊✲♠❛✐❧✿ ❞✳❝✉❜❡r❡s❅s❤❡✣❡❧❞✳❛❝✳✉❦
+‡❉❡♣❛rt♠❡♥t ♦❢ ❊❝♦♥♦♠✐❝s✱ ❯♥✐✈❡rs✐t② ♦❢ ❆❧✐❝❛♥t❡✳ ❊✲♠❛✐❧✿ t❡✐❣♥✐❡r❅✉❛✳❡s
+✶
+✶ ■♥tr♦❞✉❝t✐♦♥
+●❡♥❞❡r ✐♥❡q✉❛❧✐t② ✐s ❛ ♣❡r✈❛s✐✈❡ ❢❡❛t✉r❡ ✐♥ ♠❛♥② ❝♦✉♥tr✐❡s✱ ❡s♣❡❝✐❛❧❧② ❞❡✈❡❧♦♣✐♥❣ ♦♥❡s✳ ●❛♣s
+❜❡t✇❡❡♥♠❛❧❡❛♥❞❢❡♠❛❧❡♦✉t❝♦♠❡s❛♥❞♦♣♣♦rt✉♥✐t✐❡s❛r❡♣r❡s❡♥t✐♥s❡✈❡r❛❧❞✐♠❡♥s✐♦♥s✱✐♥❝❧✉❞✲
+✐♥❣ ❡❞✉❝❛t✐♦♥✱ ❡❛r♥✐♥❣s✱ ♦❝❝✉♣❛t✐♦♥✱ ❛❝❝❡ss t♦ ❢♦r♠❛❧ ❡♠♣❧♦②♠❡♥t✱ ❛❝❝❡ss t♦ ❡♥tr❡♣r❡♥❡✉rs❤✐♣✱
+❛❝❝❡ss t♦ ♣r♦❞✉❝t✐✈❡ ✐♥♣✉ts✱ ♣♦❧✐t✐❝❛❧ r❡♣r❡s❡♥t❛t✐♦♥✱ ♦r ❜❛r❣❛✐♥✐♥❣ ♣♦✇❡r ✐♥s✐❞❡ t❤❡ ❤♦✉s❡✲
+❤♦❧❞✳ ❉♦❧❧❛r ❛♥❞ ●❛tt✐ ✭✶✾✾✾✮✱ ❢♦r ✐♥st❛♥❝❡✱ ❝❛❧❝✉❧❛t❡ t❤❛t✱ ✐♥ ✶✾✾✵✱ ♦♥❧② ✺✪ ♦❢ ❛❞✉❧t ✇♦♠❡♥
+❤❛❞ s♦♠❡ ❧❡✈❡❧ ♦❢ s❡❝♦♥❞❛r② ❡❞✉❝❛t✐♦♥ ✐♥ t❤❡ ♣♦♦r❡st q✉❛rt✐❧❡ ♦❢ ❝♦✉♥tr✐❡s✱ ❤❛❧❢ ♦❢ t❤❡ ❝♦rr❡✲
+s♣♦♥❞✐♥❣ ❧❡✈❡❧ ❢♦r ♠❡♥✳ ❆❧t❤♦✉❣❤ t❤❡ ❣❛♣s ✐♥ ❡♠♣❧♦②♠❡♥t ❛♥❞ ♣❛② ❛r❡ ❝❧♦s✐♥❣ ♠✉❝❤ ❢❛st❡r
+✐♥ ❞❡✈❡❧♦♣✐♥❣ ❝♦✉♥tr✐❡s t❤❛♥ t❤❡② ❞✐❞ ✐♥ ✐♥❞✉str✐❛❧✐③❡❞ ♦♥❡s ✭❚③❛♥♥❛t♦s ✶✾✾✾✮✱ t❤❡ ♣r❡✈❛❧❡♥❝❡
+♦❢ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t② ✐s st✐❧❧ s✐③❛❜❧❡✱ ❡s♣❡❝✐❛❧❧② ✐♥ ❙♦✉t❤ ❆s✐❛ ❛♥❞ t❤❡ ▼✐❞❞❧❡ ❊❛st ❛♥❞ ◆♦rt❤
+❆❢r✐❝❛ ✭❑❧❛s❡♥ ❛♥❞ ▲❛♠❛♥♥❛ ✷✵✵✾✮✳ ▼♦r❡♦✈❡r✱ ✇♦♠❡♥ ❛r❡ ✉♥❞❡rr❡♣r❡s❡♥t❡❞ ❛♠♦♥❣ t♦♣ ♣♦s✐✲
+t✐♦♥s ✐♥ ♠♦st ❝♦✉♥tr✐❡s✿ ❡✈❡♥ ✐♥ t❤❡ ♠♦st ❞❡✈❡❧♦♣❡❞ ❝♦✉♥tr✐❡s✱ t❤❡ ❛✈❡r❛❣❡ ✐♥❝✐❞❡♥❝❡ ♦❢ ❢❡♠❛❧❡s
+❛♠♦♥❣ ❡♠♣❧♦②❡rs ✐s ❧❡ss t❤❛♥ ✸✵✪ ✭❲♦r❧❞ ❇❛♥❦ ✷✵✵✶✮✳
+❊✈❡r②t❤✐♥❣ ❡❧s❡ ❡q✉❛❧✱ ❛ ❜❡tt❡r ✉s❡ ♦❢ ✇♦♠❡♥✬s ♣♦t❡♥t✐❛❧ ✐♥ t❤❡ ♠❛r❦❡t ✐s ❧✐❦❡❧② t♦ r❡s✉❧t
+✐♥ ❣r❡❛t❡r ♠❛❝r♦❡❝♦♥♦♠✐❝ ❡✣❝✐❡♥❝②✳ ❲❤❡♥ t❤❡② ❛r❡ ❢r❡❡ t♦ ❝❤♦♦s❡ ♦❝❝✉♣❛t✐♦♥✱ ❢♦r ❡①❛♠♣❧❡✱
+♠♦st t❛❧❡♥t❡❞ ♣❡♦♣❧❡ ✲ ✐♥❞❡♣❡♥❞❡♥t❧② ♦❢ t❤❡✐r ❣❡♥❞❡r ✲ t②♣✐❝❛❧❧② ♦r❣❛♥✐③❡ ♣r♦❞✉❝t✐♦♥ ❝❛rr✐❡❞
+♦✉t ❜② ♦t❤❡rs✱ s♦ t❤❡② ❝❛♥ s♣r❡❛❞ t❤❡✐r ❛❜✐❧✐t② ❛❞✈❛♥t❛❣❡ ♦✈❡r ❛ ❧❛r❣❡r s❝❛❧❡✳ ❋r♦♠ t❤✐s ♣♦✐♥t
+♦❢ ✈✐❡✇✱ ♦❜st❛❝❧❡s t♦ ✇♦♠❡♥✬s ❛❝❝❡ss t♦ ❡♥tr❡♣r❡♥❡✉rs❤✐♣ r❡❞✉❝❡ t❤❡ ❛✈❡r❛❣❡ ❛❜✐❧✐t② ♦❢ t❤❡
+❝♦✉♥tr②✬s ❡♥tr❡♣r❡♥❡✉rs ❛♥❞ ❛✛❡❝t ♥❡❣❛t✐✈❡❧② t❤❡ ✇❛② ♣r♦❞✉❝t✐♦♥ ✐s ♦r❣❛♥✐③❡❞ ✐♥ t❤❡ ❡❝♦♥♦♠②
+❛♥❞✱ ❤❡♥❝❡✱ ✐ts ❡✣❝✐❡♥❝②✳
+❚❤❡r❡ ❛r❡ ♠❛♥② ❡♠♣✐r✐❝❛❧ ❛rt✐❝❧❡s st✉❞②✐♥❣ t❤❡ t✇♦✲✇❛② r❡❧❛t✐♦♥s❤✐♣ ❜❡t✇❡❡♥ ❡❝♦♥♦♠✐❝
+❞❡✈❡❧♦♣♠❡♥t ❛♥❞ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t②✱ ❧✐❦❡ ●♦❧❞✐♥ ✭✶✾✾✵✮✱ ❍✐❧❧ ❛♥❞ ❑✐♥❣ ✭✶✾✾✺✮✱ ❉♦❧❧❛r ❛♥❞ ●❛tt✐
+✭✶✾✾✾✮✱ ❚③❛♥♥❛t♦s ✭✶✾✾✾✮✱ ❑❧❛s❡♥ ✭✷✵✵✷✮✱ ♦r ❑❧❛s❡♥ ❛♥❞ ▲❛♠❛♥♥❛ ✭✷✵✵✾✮✳ ❚❤✐s ❧✐t❡r❛t✉r❡ ❤❛s
+r❡❛❝❤❡❞ s♦♠❡ ❝♦♥s❡♥s✉s ♦♥ t❤❡ ❢❛❝t t❤❛t t❤❡r❡ ✐s ❛ ♣♦s✐t✐✈❡ ❡✛❡❝t ♦❢ ❡❝♦♥♦♠✐❝ ❣r♦✇t❤ ♦♥ ❣❡♥❞❡r
+❡q✉❛❧✐t② ❛♥❞ ❛ ♥❡❣❛t✐✈❡ ❡✛❡❝t ♦❢ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t② ♦♥ ❡❝♦♥♦♠✐❝ ❞❡✈❡❧♦♣♠❡♥t✳✶ ❲✐t❤ r❡s♣❡❝t
+♦❢ t❤❡ t❤❡♦r❡t✐❝❛❧ ❧✐t❡r❛t✉r❡✱ s❡✈❡r❛❧ st✉❞✐❡s ❤❛✈❡ ❢♦❝✉s❡❞ ♦♥ ❡①♣❧❛✐♥✐♥❣ t❤❡ ❡✛❡❝ts ♦❢ ❡❝♦♥♦♠✐❝
+❣r♦✇t❤ ♦♥ t❤❡ ❣❡♥❞❡r ❣❛♣✱ ❧✐❦❡ ●❛❧♦r ❛♥❞ ❲❡✐❧ ✭✶✾✾✻✮✱ ❋❡r♥❛♥❞❡③ ✭✷✵✵✾✮✱ ♦r ❉✉✢♦ ✭✷✵✶✵✮✳
+❖t❤❡r t❤❡♦r❡t✐❝❛❧ ❛rt✐❝❧❡s ❛♥❛❧②③❡ t❤❡ r❡✈❡rs❡ ❡✛❡❝t✱ ✐✳❡✳ t❤❡ ✐♠♣❛❝t ♦❢ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t② ♦♥
+❞❡✈❡❧♦♣♠❡♥t✳ ❚❤❡s❡ t❤❡♦r✐❡s ❛r❡✱ ✐♥ ♠♦st ❝❛s❡s✱ ❜❛s❡❞ ♦♥ t❤❡ ❢❡rt✐❧✐t② ❛♥❞ ❝❤✐❧❞r❡♥✬s ❤✉♠❛♥
+✶❖♥❡ r❡♠❛r❦❛❜❧❡ ❡①❝❡♣t✐♦♥ ✐s t❤❡ ♣✐♦♥❡❡r st✉❞② ♦❢ ❇❛rr♦ ❛♥❞ ▲❡❡ ✭✶✾✾✹✮✳ ■♥ t❤✐s ♣❛♣❡r ❛♥❞ ✐♥ ❞✐✛❡r❡♥t
+st✉❞✐❡s t❤❛t ❢♦❧❧♦✇❡❞ ✭❇❛rr♦ ❛♥❞ ▲❡❡ ✶✾✾✻✱ ❇❛rr♦ ❛♥❞ ❙❛❧❛✲✐✲▼❛rt✐♥ ✷✵✵✸✮ t❤❡ ❛✉t❤♦rs ✜♥❞ t❤❛t ✇❤❡♥ t❤❡②
+✐♥❝❧✉❞❡ ♠❛❧❡ ❛♥❞ ❢❡♠❛❧❡ ♣r✐♠❛r② ❛♥❞ s❡❝♦♥❞❛r② s❝❤♦♦❧✐♥❣ ✐♥ t❤❡✐r r❡❣r❡ss✐♦♥s t❤❡ ❝♦❡✣❝✐❡♥t ❛ss♦❝✐❛t❡❞ ✇✐t❤
+❢❡♠❛❧❡ s❝❤♦♦❧✐♥❣ ✐s ♥❡❣❛t✐✈❡✳ ❚❤❡② ✐♥t❡r♣r❡t t❤✐s ♥❡❣❛t✐✈❡ s✐❣♥ ❛s ❛ r❡✢❡❝t✐♦♥ ♦❢ ❛ ❧❛r❣❡ ❣❛♣ ✐♥ s❝❤♦♦❧✐♥❣
+❜❡t✇❡❡♥ ❣❡♥❞❡rs ✇❤✐❝❤ ✐♥ t✉r♥ ✐s ❛ ♣r♦①② ❢♦r ❜❛❝❦✇❛r❞♥❡ss✳
+✷
+❝❛♣✐t❛❧ ❝❤❛♥♥❡❧s✱ ❧✐❦❡ ●❛❧♦r ❛♥❞ ❲❡✐❧ ✭✶✾✾✻✮✱ ❉♦❡♣❦❡ ❛♥❞ ❚❡rt✐❧t ✭✷✵✵✾✮✱ ▲❛❣❡r❧♦❢ ✭✷✵✵✸✮ ♦r
+❇❧❛❝❦❞❡♥❡t❛❧✳ ✭✷✵✵✻✮✳✷ ●❛❧♦r❛♥❞❲❡✐❧✭✶✾✾✻✮✱❢♦r✐♥st❛♥❝❡✱❛r❣✉❡t❤❛t❛♥✐♥❝r❡❛s❡✐♥✇♦♠❡♥✬s
+r❡❧❛t✐✈❡ ✇❛❣❡ ✐♥❝r❡❛s❡s t❤❡ ❝♦st ♦❢ r❛✐s✐♥❣ ❝❤✐❧❞r❡♥✱ ✇❤✐❝❤ ❧♦✇❡rs ♣♦♣✉❧❛t✐♦♥ ❣r♦✇t❤✱ ✐♥❝r❡❛s❡s
+❡❞✉❝❛t✐♦♥ ❧❡✈❡❧s ❛♥❞ ❧❡❛❞s t♦ ❤✐❣❤❡r ❧❛❜♦r ♣r♦❞✉❝t✐✈✐t② ❛♥❞ ❤✐❣❤❡r ❢✉t✉r❡ ❣r♦✇t❤✳
+❚❤❡r❡ ❤❛s ❜❡❡♥✱ ❤♦✇❡✈❡r✱ ✈❡r② ❧✐tt❧❡ t❤❡♦r❡t✐❝❛❧ ✇♦r❦ ♦♥ t❤❡ ❢❡♠❛❧❡ ❧❛❜♦r ♣r♦❞✉❝t✐✈✐t②
+❝❤❛♥♥❡❧✱ ✐✳❡✳ ♦♥ t❤❡ ♥❡❣❛t✐✈❡ ❡✛❡❝ts ♦❢ ❣❡♥❞❡r ✐♥❡q✉❛❧✐t② ✐♥ t❤❡ ❧❛❜♦r ♠❛r❦❡t ♦♥ ❝✉rr❡♥t ❛❣❣r❡✲
+❣❛t❡ ♣r♦❞✉❝t✐✈✐t②✳ ■♥t✉✐t✐✈❡❧②✱ ❛ss✉♠✐♥❣ t❤❛t ♣❡♦♣❧❡✬s ❛❜✐❧✐t② ✐s ❞✐str✐❜✉t❡❞ r❛♥❞♦♠❧②✱ ❣❡♥❞❡r
+✐♥❡q✉❛❧✐t② ✐♥ t❤❡ ❧❛❜♦r ♠❛r❦❡t ✐s ❡①♣❡❝t❡❞ t♦ ❞✐st♦rt t❤❡ ❛❧❧♦❝❛t✐♦♥ ♦❢ ♣r♦❞✉❝t✐✈❡ r❡s♦✉r❝❡s ❛♥❞
+✐♠♣❛❝t ❛❣❣r❡❣❛t❡ ♣r♦❞✉❝t✐✈✐t② ♥❡❣❛t✐✈❡❧②✳ ❊st❡✈❡✲❱♦❧❛rt ✭✷✵✵✾✮ ✐s✱ t♦ ♦✉r ❦♥♦✇❧❡❞❣❡✱ t❤❡ ♦♥❧②
+♣❛♣❡r t❤❛t ❤✐❣❤❧✐❣❤ts t❤✐s ❝❤❛♥♥❡❧✳ ❙❤❡ ♣r❡s❡♥ts ❛ ♠♦❞❡❧ ♦❢ ♦❝❝✉♣❛t✐♦♥❛❧ ❝❤♦✐❝❡ ❛♥❞ t❛❧❡♥t ❤❡t✲
+❡r♦❣❡♥❡✐t②✱ ❛♥❞ ✜♥❞s t❤❛t ❧❛❜♦r ♠❛r❦❡t ❞✐s❝r✐♠✐♥❛t✐♦♥ ❧❡❛❞s t♦ ❧♦✇❡r ❛✈❡r❛❣❡ ❡♥tr❡♣r❡♥❡✉r✐❛❧
+t❛❧❡♥t✱ ❧♦✇❡r❢❡♠❛❧❡❤✉♠❛♥❝❛♣✐t❛❧❛❝❝✉♠✉❧❛t✐♦♥✳ ❚❤✐s✱ ✐♥t✉r♥✱ ❤❛s❛♥❡❣❛t✐✈❡✐♠♣❛❝t♦♥t❡❝❤✲
+♥♦❧♦❣② ❛❞♦♣t✐♦♥ ❛♥❞ ✐♥♥♦✈❛t✐♦♥ ❛♥❞✱ s♦✱ ✐t r❡❞✉❝❡s ❡❝♦♥♦♠✐❝ ❣r♦✇t❤✳ ❚❤❡ ♠♦❞❡❧✱ ❤♦✇❡✈❡r✱ ✐s
+♦♥❧② ✉s❡❞ t♦ ❞❡r✐✈❡ q✉❛❧✐t❛t✐✈❡ r❡s✉❧ts ❜✉t ♥♦t t♦ ♣❡r❢♦r♠ ♥✉♠❡r✐❝❛❧ ❡①❡r❝✐s❡s✳
+❋✐♥❛❧❧②✱ ♦♥ t❤❡ q✉❛♥t✐t❛t✐✈❡ s✐❞❡✱ ❍s✐❡❤ ❡t ❛❧✳ ✭✷✵✵✶✮ ❡st✐♠❛t❡s t❤❡ ❝♦♥tr✐❜✉t✐♦♥ t♦ ❯✳❙✳
+❡❝♦♥♦♠✐❝ ❣r♦✇t❤ ❢r♦♠ t❤❡ ❝❤❛♥❣✐♥❣ ♦❝❝✉♣❛t✐♦♥❛❧ ❛❧❧♦❝❛t✐♦♥ ♦❢ ✇❤✐t❡ ✇♦♠❡♥✱ ❜❧❛❝❦ ♠❡♥✱ ❛♥❞
+❜❧❛❝❦ ✇♦♠❡♥ ❜❡t✇❡❡♥ ✶✾✻✵ ❛♥❞ ✷✵✵✽✳ ❚❤❡ ♣❛♣❡r ✜♥❞s t❤❛t t❤❡ ✐♠♣r♦✈❡❞ ❛❧❧♦❝❛t✐♦♥ ♦❢ t❛❧❡♥t
+✇✐t❤✐♥ t❤❡ ❯♥✐t❡❞ ❙t❛t❡s ❛❝❝♦

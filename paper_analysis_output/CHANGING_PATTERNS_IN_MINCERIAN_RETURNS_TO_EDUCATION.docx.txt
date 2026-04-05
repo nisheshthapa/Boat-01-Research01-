@@ -1,0 +1,95 @@
+CHANGING PATTERNS IN MINCERIAN RETURNS TO EDUCATION AND
+EMPLOYMENT STRUCTURE IN THREE ASIAN COUNTRIES
+Aashish Mehta*, Jesus Felipe+ , Pilipinas Quising + , Shiela Camingue+
+*University of California-Santa Barbara; + Asian Development Bank
+8 November 2007
+Abstract:
+We analyze large nationally representative surveys of the labor force from three developing Asian
+economies (India, the Philippines and Thailand) at two points in time separated by a decade or
+more. Secondary and tertiary education attainment rose in the interim while the Mincerian
+education-wage profile became more convex. We document these shifts, allowing for inter-cohort
+dynamics. Returns to secondary education fell. Returns to college rose for older workers
+everywhere and for young workers in India, but fell for young Thais and Filipinos. We develop a
+new decomposition that permits us to attribute the shifting returns to education to the evolving
+structure of employment and inter- and intra-industry wage patterns. Secondary returns fell
+sharply in every sector as secondary-educated workers rapidly became available, while
+employment structures shifted slowly to absorb them. Conversely, rising returns within modern
+services were instrumental in lifting the returns to tertiary education. More manufacturing jobs
+will enable the Philippines to leverage higher growth from its human capital stock. Returns to
+secondary education in India have come to depend less on the manufacturing sector as
+manufacturing employment growth has been concentrated in low-skill sub-sectors. The inter-
+cohort divergence in returns to college arises in the Philippines and Thailand because excess
+young college-educated workers are pushed into low-wage or low-return jobs, while older college
+graduates are more likely to work in modern services. As modern service employment grows
+slowly, the largest and growing share of services employment has been in low-wage traditional
+services. From an employment perspective, “services-led development” therefore appears to be a
+red herring.
+Disclaimer: This paper represents the views of its authors, and does not represent those of the
+Asian Development Bank, its Executive Directors, or the countries they represent.
+Acknowledgement: This paper grew out of research conducted for preparation of the Asian
+Development Bank’s Asian Development Outlook 2007. We are grateful to Frank Harrigan and
+Ifzal Ali for encouragement, material support and comments. We have benefitted greatly from
+Rana Hasan’s insights and knowledge of the data. Jewelwayne Cayne, Gemma Estrada, Juthathip
+Jongwanich, Surachai Khitatrakun, Ned Magtibay-Ramos, Dalisay Maligalig, Manuela Prina,
+Guntur Sugiyarto, Ashish Thapliyal, Saitien Thongplensri, the ADB’s education community of
+practice, and staff at ADB’s resident missions provided useful advice, logistical support and help
+with translation, numbers, comments and criticism. Colleagues at the Philippines’ and Thailand’s
+National Statistical Offices, particularly Anon Juntavich, were very helpful with documentation.
+All errors are our own.
+2
+I. Introduction
+Studies from several developing countries have noted that the Mincerian wage-education
+profile has become increasingly convex. In particular, the Mincerian returns1 to tertiary
+education have usually risen while the returns to secondary education have typically declined2 .
+Our three countries of interest – India, the Philippines and Thailand, are no exceptions to this
+trend. However, a key finding is that for young Thais and Filipinos, the returns to college have
+begun to fall already. All of these trends have had a strong influence on wage inequality, which
+has risen across much of the developing world. Hasan (2007) applies methods developed by
+Fields (2003) and finds that education is the most important measured variable for statistically
+explaining the recent growth in inequality in India, Indonesia and the Philippines.
+This should make education the most useful policy tool for intervening in income
+distribution in developing countries. Against this backdrop, declining returns to secondary
+education represent a substantial and worrying loss of traction by government on the distribution
+of income. Understanding the cause of this decline is therefore vital. Similarly, identifying the
+source of the rising returns to tertiary education, and why returns have begun to fall for some
+workers, will help governments to develop appropriate higher education strategies to maximize
+the growth dividend that these payoffs promise without overinvesting in an asset that may
+eventually display diminishing returns. This paper advances our understanding of these issues by
+examining how changes in the returns relate to the types of jobs and workers available.
+This examination of the industrial structure of employment is timely, as a variety of
+recent international growth stories have generated renewed interest in industrial policy –
+especially as it relates to the manufacturing sector. Perhaps the most widely cited stories are:
+Chinese government involvement in directing production and financial intermediation during two
+and a half decades of high growth; and a widely held view that India’s difficulties with
+infrastructure development are a significant barrier on growth; although there has been growing
+interest in skills and infrastructure bottlenecks in a variety of other rapidly growing countries.
+There is also a large literature (Felipe et Al. 2007), linked to the work of Kaldor (1967)
+documenting the centrality of manufacturing, with its increasing returns to scale, as an engine of
+1 It is by now obligatory in any paper on returns to education to include a disclaimer stating that the choice
+of the term “return” here is not meaningful – simply conventional. We use the term as shorthand for “the
+difference in average log-wages paid to those with a particular educational qualification and those without
+it, controlling for work-experience.” In other words, it is a useful statistic for discussing the wage
+distribution, but not necessarily for deploying public investment. We refer to these limitations later in the
+text.
+2 For evidence from other developing countries, see Savanti and Patrinos (2005, Argentina), Esquivel and
+Rodriguez-Lopez (2003, Mexico), Park et Al (2004, China), World Bank/DFID/ ADB (2006, Nepal) and
+Nguyen (2006, Vietnam).
+3
+growth. More recent empirical work, much of it drawn from product level data (see Rodrik, 2006
+for a summary) implies that the prospects for growth through diversification and upgrading of
+manufactures are substantial. Yet, industrialization does require governments and other legal
+institutions to solve important coordination failures, most vitally in: infrastructure provision;
+contract enforcement; control of corruption; labor-relations and regulation; financial sector
+stability; and evolving suitably transferable property rights (especially for land).3 Distortions in
+goods markets must also be limited. When the state falls short in these endeavors, one market
+response has been to shift labor and other resources into services and related activities that are
+less encumbered by such shortcomings. Such shifts may have great consequence for the returns
+to education.
+These issues have particular resonance in the countries we study. Bannerjee (2006) and
+Kochar et al (2006) have attributed the growth in India’s information technology and IT-enabled
+services industry in large measure to the availability of highly skilled wokers, and argue that this
+skill endowment that was created and under-utilized as a result of several decades of inflexible
+industrial policies. Since these policies have been relaxed, returns to education have shot up, and
+the modern service sector has accelerated and is credited with having had strong expenditure
+spillovers. Meanwhile, in terms of income distribution, the key outstanding challenge is to
+develop better paid employment opportunities for the large majority of less 

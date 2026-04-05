@@ -1,0 +1,149 @@
+Industrialization and Global Value Chain Participation
+An Examination of Constraints Faced by the Private Sector in Nepal
+This paper examines the constraints faced by Nepal, a least developed landlocked country, in participating
+in regional and global value chains. It analyzes key economic data, reviews recent and relevant publications,
+and draws on interviews with policymakers and stakeholders. The paper identifies behind- and beyond-the-
+border factors that reduce competitiveness and the ability of the private sector to participate and benefit
+from regional and global value chains. It also conducted case studies with two leading firms in Nepal.
+InDustrIAlIzAtIon
+About the Asian Development Bank
+AnD GloBAl VAlue
+ADB’s vision is an Asia and Pacific region free of poverty. Its mission is to help its developing member
+countries reduce poverty and improve the quality of life of their people. Despite the region’s many successes,
+ChAIn PArtICIPAtIon:
+it remains home to approximately two-thirds of the world’s poor: 1.6 billion people who live on less than $2
+a day, with 733 million struggling on less than $1.25 a day. ADB is committed to reducing poverty through
+inclusive economic growth, environmentally sustainable growth, and regional integration.
+An exAmInAtIon of
+Based in Manila, ADB is owned by 67 members, including 48 from the region. Its main instruments for
+helping its developing member countries are policy dialogue, loans, equity investments, guarantees, grants,
+and technical assistance. ConstrAInts fACeD By the
+PrIVAte seCtor In nePAl
+Yurendra Basnett and Posh Raj Pandey
+adb economics
+no. 410
+working paper series
+october 2014
+AsiAn Development BAnk
+6 ADB Avenue, Mandaluyong City
+1550 Metro Manila, Philippines ASIAN DEVELOPMENT BANK
+www.adb.org
+Electronic copy available at: https://ssrn.com/abstract=2511140
+Electronic copy available at: http://ssrn.com/abstract=2511140
+ADB Economics Working Paper Series
+Industrialization and Global Value Chain Participation:
+An Examination of Constraints Faced by the Private Sector
+in Nepal
+Yurendra Basnett and Posh Raj Pandey
+No. 410 | 2014
+Electronic copy available at: http://ssrn.com/abstract=2511140
+Yurendra Basnett(y.basnett@odi.org.uk) is a Research
+Fellow at the International Economic Development
+Group of the Overseas Development Institute in
+London. Posh Raj Pandey (posh.pandey@sawtee.org) is
+Executive Chairman of the South Asia Watch on Trade,
+Economics and Environment.
+We would like to thank Julia Tijaja, Patrick Low, Jodie
+Keane, and Dirk Willem te Velde for comments and
+suggestions; Jane Kennan for data and editorial support;
+and Kishor Maharjan for the collection of information for
+the case studies. We would also like to thank Victoria Cox
+and Mobolaji Oyeniji for providing administrative support.
+ASIAN DEVELOPMENT BANK
+Electronic copy available at: https://ssrn.com/abstract=2511140
+Asian Development Bank
+6 ADB Avenue, Mandaluyong City
+1550 Metro Manila, Philippines
+www.adb.org
+© 2014 by Asian Development Bank
+October 2014
+ISSN 2313-6537 (Print), 2313-6545 (e-ISSN)
+Publication Stock No. WPS146885-3
+The views expressed in this paper are those of the author and do not necessarily reflect the views and policies of the Asian
+Development Bank (ADB) or its Board of Governors or the governments they represent.
+ADB does not guarantee the accuracy of the data included in this publication and accepts no responsibility for any
+consequence of their use.
+By making any designation of or reference to a particular territory or geographic area, or by using the term “country” in this
+document, ADB does not intend to make any judgments as to the legal or other status of any territory or area.
+Note: In this publication, “$” refers to US dollars.
+The ADB Economics Working Paper Series is a forum for stimulating discussion and eliciting feedback
+on ongoing and recently completed research and policy studies undertaken by the Asian Development
+Bank (ADB) staff, consultants, or resource persons. The series deals with key economic and
+development problems, particularly those facing the Asia and Pacific region; as well as conceptual,
+analytical, or methodological issues relating to project/program economic analysis, and statistical data
+and measurement. The series aims to enhance the knowledge on Asia’s development and policy
+challenges; strengthen analytical rigor and quality of ADB’s country partnership strategies, and its
+subregional and country operations; and improve the quality and availability of statistical data and
+development indicators for monitoring development effectiveness.
+The ADB Economics Working Paper Series is a quick-disseminating, informal publication whose titles
+could subsequently be revised for publication as articles in professional journals or chapters in books.
+The series is maintained by the Economics and Research Department.
+Electronic copy available at: https://ssrn.com/abstract=2511140
+Electronic copy available at: http://ssrn.com/abstract=2511140
+CONTENTS
+TABLES AND FIGURES iv
+ABSTRACT vi
+I. INTRODUCTION 1
+II. PROFILE OF THE ECONOMY 2
+A. Weak Economic Growth and Transformation 2
+B. Increasing Trade Imbalance 3
+C. Minimal Private Sector Participation in Global Value Chains 5
+III. INDUSTRIAL POLICY IN NEPAL 6
+A. Brief Historical Overview 6
+B. Recent Reforms 8
+C. Formulation and Implementation Process 9
+IV. EFFECTIVENESS AND IMPACT OF INDUSTRIAL POLICY 9
+A. Declining Productivity and De-industrialization 9
+B. Inability to Address Market and Coordination Failures 12
+V. GLOBAL VALUE CHAIN PARTICIPATION AND PRIVATE SECTOR EXPERIENCE 13
+A. The Importance of Global Value Chains 13
+B. Case Study: Gorkha Tea Estate 15
+C. Case Study: Nepal Ekarat Engineering Company 20
+VI. CONSTRAINTS TO INDUSTRIAL DEVELOPMENT AND GLOBAL
+VALUE CHAIN PARTICIPATION 23
+A. Behind-the-Border Constraints 23
+B. Beyond-the-Border Issues 29
+VII. LESSONS FROM NEPAL: THE IMPORTANCE OF EFFECTIVE
+INDUSTRIAL POLICY 31
+APPENDIX: TRADE AND MANUFACTURING DATA 33
+REFERENCES 39
+Electronic copy available at: https://ssrn.com/abstract=2511140
+TABLES AND FIGURES
+TABLES
+1 Firm Characteristics in the Manufacturing Sector, 2013 6
+2 Manufacturing Performance 10
+3 Average Total Factor Productivity 11
+4 Export of Manufactured Products 12
+5 Indicators of Industrial Policy Management Capability 13
+6 Tea Plantation and Production 16
+7 Gorkha Tea Estate Production 17
+8 Share of Non-tariff Measures in all Non-tariff Barriers in
+the South Asian Association for Regional Cooperation 30
+FIGURES
+1 Real GDP Growth 2
+2 Real Value Added by Sector 3
+3 Nepal's Exports, Imports, and Trade Balance 4
+4 Direction of Exports 4
+5 Sources of Imports 5
+6 Deepening Smile Curve 14
+7 Tea Value Chain 17
+8 Transformer Production 20
+9 Production Value 21
+10 Transformer Value Chain 21
+11 Foreign Direct Investment 24
+12 Logistics Performance Indicators, 2012 25
+13 Electricity Production 27
+14 Electricity Production from Hydroelectric Sources 27
+Electronic copy available at: https://ssrn.com/abstract=2511140
+ABSTRACT
+The world’s trade landscape is being shaped by global value chains, which present new opportunities as
+well as challenges to developing countries. While large developing countries are leveraging the benefits
+of global value chains, smaller economies have been less successful. In this paper we examine the
+constraints faced by Nepal, a land-locked least developed country, in participating in global value
+chains. We find that weak and ineffective industrial policy has led to de-industrialization, which in turn
+has reduced productive capacity. The high cost of transport and energy, inadequate provision of public
+goods and low levels of investment reduce the country’s ability to participate in global value chains. As
+a land-locked country, Nepal is dependent on regional neighbors for access to global markets. Shallow
+regional integration, the prevalence of non-tariff barriers, and inefficient transit trade further
+disadvantage Nepal.
+Keywords: industrial policy, global val

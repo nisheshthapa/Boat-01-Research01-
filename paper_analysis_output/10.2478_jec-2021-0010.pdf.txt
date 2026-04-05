@@ -1,0 +1,99 @@
+ECONOMICS AND CULTURE 18(2), 2021
+DOI: 10.2478/jec-2021-0010
+HUMAN CAPITAL DEVELOPMENT AT HIGHER EDUCATION
+INSTITUTIONS
+Oksana Lentjushenkova
+EKA University of Applied Sciences, Riga, Latvia, oksana@augstskola.lv
+DOI: 10.1515/jec-2016-0014
+Received 17 August 2021; accepted 20 November 2021
+Abstract
+Research purpose. Currently, higher education institutions (HEIs) are faced with new challenges. They
+have to compete globally and take into account modern trends in education and science. Human capital
+becomes one of the most significant resources for HEI performance. The purpose of the study is to
+determine which factors influence human capital development at HEI.
+Design / Methodology / Approach. Selected human capital development factors were analyzed at Latvian
+HEIs. Factors including existing laws and conformity assessment procedures and requirements were
+considered. A survey was utilized to determine the most influential factors in human capital development
+at Latvian HEIs. The survey results were analyzed by implementing CATPCA to identify the most critical
+factors.
+Findings. The results show that essential elements of human capital at HEI are the pedagogical competence
+of the academic staff, their scientific competence, and the number of professionals from industry that are
+part of the academic staff. The CATPCA results revealed four main factors influencing human capital
+development at HEI, which could be divided into 1) staff competence and motivation; 2) legislation and
+development strategy; 3) availability of resources; 3) cooperation.
+Originality / Value / Practical implications. Human capital is one of the key factors for the sustainability
+of HEIs in Latvia. By accounting for the factors that influence the development of human capital in HEIs,
+institutions can more effectively and proactively develop human capital management strategies, which
+allow the institutions to achieve performance in the long term.
+Keywords: human capital, higher education institutions, development.
+JEL codes: J24; M12; M50.
+Citation: Lentjushenkova, O. (2021). Human capital development at higher education institutions. Economics and Culture, 18(2), 5-
+14. https://doi.org/10.2478/jec-2021-0010
+Introduction
+The competitiveness of higher education institutions (hereinafter – HEIs) today depends on
+several factors. Last ten years, HEIs have faced new challenges: globalization, migration,
+digitalization etc. They have to compete globally and consider modern trends in education and
+science. The level and quality of human capital within each HEI plays a significant role in an
+institution's ability to not only deliver high-quality instruction to students but also in an
+institution's ability to create new business and organizational processes. As the context changes,
+the requirements that determine the quality of a HEI, such as scientific publications, art-related
+outputs, books, patents, study courses' content, etc., have changed as well.
+By analyzing the indicators of intellectual capital development at Latvian HEIs, utilizing the
+available information in National Scientific Information System (NZDIS, 2019) and HEIs reports,
+it could be concluded that the performance of HEIs is different. A HEI is more focused on human
+capital development and performs better in the fields which are regulated by the legislation and
+© 2021 Authors. This is an open-access article licensed under the Creative Commons Attribution-NonCommercial-NoDerivs
+License (http://creativecommons.org/licenses/by-nc-nd/3.0/)
+accreditation criteria. Leading HEIs (mostly universities) have more academic staff with a
+Doctoral degree and professors. As a result, they have better indicators of scientific activities and
+outcomes, for example, a larger number of scientific publications in international cited databases,
+such as Scopus and Web of Science.
+The purpose of this study is to determine factors that influence human capital development at
+HEI. The following hypothesis was formulated: the most important factors influencing human
+capital development are legislation and the type of HEI (university, academy, university of
+applied sciences, college).
+This study was organized around a semi-structured questionnaire. Using a general sample of
+respondents who are represented by rectors, vice-rectors, or college principals of 54 Latvian HEIs,
+the data were analyzed using quantitative statistical methods.
+The factors influencing human capital development at HEI could be divided as follows: factors
+related and linked to conformity assessment; factors related to the quality and motivation of the
+HEI staff; factors related to cooperation with other institutions; and financial factors.
+Literature Review
+As the development trends of society change and the degree of globalization increases, the role
+and tasks of HEIs change. Today, HEIs need to keep pace with global trends in the digitalization
+of education and access to information, the free movement of people between countries, work
+organization (where flexible working hours and teleworking are increasingly prevalent),
+economic change and geopolitical processes (Segundo et al., 2018). HEIs become an ecosystem
+that unites several stakeholders and in which intellectual capital is accumulated and developed
+(Dumay et al., 2017).
+Today's student is significantly different from a student who studied in higher education ten years
+ago. At present, HEIs have to offer study content that would be adaptable to the needs of the
+student and would be available remotely at any time of the day (OECD, 2020). In these
+circumstances, the ability of HEI staff and teachers to offer such content is significantly
+increasing. That is why one of the primary tasks of HEIs is the development of human capital.
+Human capital is the stock of skills, knowledge and expertise of employees that plays a significant
+role in increasing the productivity of the organization (Kucharcikova et al., 2015). Human capital
+refers to the intangible value that resides in individual competencies, which includes the expertise,
+knowledge, and experiences of academics (Secundo et al., 2015). The European Commission's
+project "Measuring Intangibles to Understand and Improve Innovation Management" (Canibano
+et al., 2002) formulates human capital as the knowledge that an employee takes with him when
+leaving the job as well as the employee's abilities. Lapiņa (2010) uses the broadest definition of
+human capital: it is a person with his physical and mental abilities, including knowledge and
+skills, a way of thinking, the ability to act in a certain way, in a certain sphere and environment,
+which determines his place and role in the society and the socio-economic development of the
+country.
+The research mentions knowledge, skills, experience, creativity, loyalty, problem-solving skills,
+motivation, ability to work in a team, etc., as components of human capital (Johanson, 2005; Hsu
+& Fang, 2009; Hormiga, Batista-Canino & Sanchez-Medina, 2011). Human capital is an integral
+part of intellectual capital is not only a valuable HEI resource but also an asset capable to create
+value (Lentjushenkova and Lapina, 2016). Organizational and human knowledge, and
+competence as a special type of investment improve the functioning of the University (Yu. Levina
+et al., 2019). HEI staff is able to create value for various stakeholders: both HEI and students, and
+the society as a whole (Sultanova et al., 2018).
+Passaro et al. (2018) consider that one of the most important aspects of the development of human
+capital in higher education is practice-oriented entrepreneurial courses and activities for students
+and aspiring academic entrepreneurs (third mission) to encourage entrepreneurialism and develop
+human capital that will allow students to pursue entrepreneurial careers, rather than become job
+seekers after graduating. Moreover, creative, highly trained, experienced, and motivated staff who
+6
+are equipped with other resources and a well-structure

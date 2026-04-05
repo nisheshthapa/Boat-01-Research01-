@@ -1,0 +1,104 @@
+Review of Development Economics,6(3),351–368,2002
+Technology Adoption, Human Capital, and
+Growth Theory
+Chris Papageorgiou*
+Abstract
+The paper explores a model in which growth is determined by a combination of human capital and tech-
+nology adoption.At the heart of the model is the notion of “contiguous knowledge”—the idea that know-
+ledge spreads out a certain distance.Because of this property of knowledge,a country can adopt existing
+technology only when it is sufficiently close to the technological frontier.Unlike the neoclassical growth
+model,the proposed model predictions are pessimistic for countries that are far away from the frontier.The
+model is thus able to account both for rapid growth episodes and economic stagnation.
+1. Introduction
+Recent work on economic growth has focused on explaining the striking variation in
+growth rates and income levels among nations.Much of the research undertaken deals
+with identifying potential growth engines and explaining their role in the development
+process.For a number of years the literature was divided into two classes of models:
+the first class was based on the notion that factor accumulation alone can account for
+the observed cross-country income dispersion,whereas the second class was centered
+around the idea that technical change is the primary source of economic growth.1This
+division became less visible after the emergence of an alternative class of models in
+which both factors of production,such as physical and human capital,as well as tech-
+nological progress are necessary engines in the development process.2
+Following this new class of models, I construct a model in which growth is deter-
+mined by a combination of human capital and technology adoption.At the heart of
+the proposed model is the notion of “contiguous knowledge”—the idea that know-
+ledge can be disseminated only a certain distance, therefore limiting the benefits of
+relative backwardness.Contiguous knowledge is motivated by the idea that countries
+that are sufficiently close to the technology frontier can grow rapidly,thus taking full
+advantage of the benefits of technology adoption.3 However, countries that are far
+away from the frontier are unable to adopt existing technologies.In the context of an
+example, contiguous knowledge would suggest that it is doubtful that an Ethiopian
+farmer will benefit from the latest advances in animal genetics, or an Indian doctor
+from the latest innovations in laser surgery,or a Nepalese shopkeeper from the latest
+innovations in computerized inventory control.It is more likely that the real benefi-
+ciaries of these new technologies are producers in developing countries closer to the
+frontier.
+One of the primary results of the model is that it can account for rapid growth
+episodes as well as economic stagnation.The nature of the model is optimistic in that
+*Papageorgiou:Louisiana State University,Baton Rouge,LA 70803,USA.Tel:225-578-3790;Fax:225-578-
+3807; E-mail: cpapa@lsu.edu. I thank Craig Burnside, David Dejong, John Duffy, Chad Jones, Boyan
+Jovanovic,Theodore Palivos,and Fidel Perez-Sebastian for their useful suggestions.Special thanks go to
+Robert Solow for his encouragement and comments.Finally,I am grateful to three anonymous referees
+whose valuable comments significantly improved this paper.All errors are my own.
+© Blackwell Publishers Ltd 2002,108 Cowley Road,Oxford OX4 1JF,UK and 350 Main Street,Malden,MA 02148,USA
+352 Chris Papageorgiou
+technology gaps present an opportunity for developing countries that are relatively
+close to the frontier to achieve rapid growth through technology adoption.Unlike the
+neoclassical growth model,however,the predictions of the model are rather pessimistic
+for countries that are far away from the frontier making them unable to take advan-
+tage of imitation. In this respect the model is consistent with empirical evidence
+(Durlauf and Johnson,1995;Quah,1997) suggesting that middle-income countries such
+as Turkey,Brazil,and Thailand are converging whereas low-income countries such as
+Ethiopia,Haiti,and Yemen are stagnant,showing no promise for rapid growth.
+This paper is related to existing work both in its aim and modeling framework.The
+model developed here is based on the R&D-based framework pioneered by Romer
+(1990) and extended by Barro and Sala-i-Martin (1995,1997) to allow for technology
+adoption. Other papers that are conceptually similar to ours include Romer (1993),
+which investigates the proposition that idea gaps are an integral part of income
+dispersion across countries,Eicher (1996) and Rodríguez-Clare (1996) which develop
+rich models in which both human capital and R&D activity are endogenous, and
+Restuccia (1997) which develops a dynamic model with schooling and technology
+adoption.Probably closer to our model is Benhabib and Spiegel (1994),which inves-
+tigates an explicit law of motion of technology with both innovation and adoption.The
+present model differs from the above mentioned models in that,owing to the notion
+of contiguous knowledge,the relationship between technology adoption and relative
+backwardness is not monotonically positive but quadratic.
+Section 2 describes the economic environment of the model.Of particular interest
+in this section is the proposed law of motion of technology which is the driving force
+of the model.Section 3 investigates the steady-state and transitional dynamics prop-
+erties of the model.Section 4 discusses the primary implications of the model,and sug-
+gests empirical tests of the proposed theory.Section 5 concludes.
+2. The Model
+Consider a two-country model in which one country is the technology leader (named
+country L),and the other is the technology follower (named country F).The leader is
+defined as the country with the highest per capita income and the highest level of
+technology.The leader country is assumed to spend a substantial amount of resources
+in R&D and devotes no resources in adopting foreign technologies. In contrast, the
+follower spends most of its resources in adopting and assimilating already existing
+technologies,and uses only limited resources in re-inventing.4An implicit assumption
+of the model is that innovations can be converted into a communicable form and
+transferred to the follower.Finally,it is assumed that the leader does not receive any
+compensation (i.e.,royalties) for the use of its technologies in poorer nations,and does
+not seek to produce abroad.
+The leader and follower countries are assumed to operate in the same economic
+environment;the main difference between the two countries is the way by which they
+obtain their production technologies.The technological leader only innovates,whereas
+the technologically backward country mostly imitates. Given this simplified frame-
+work, we can characterize a model economy that represents both the advanced and
+developing economies.Following closely Romer (1990) and Barro and Sala-i-Martin
+(1997), our model economy consists of three sectors. First, there exists a final-good
+sector,which is perfectly competitive and produces a single homogenous consumption
+good.The production of the final good requires the use of a portion of the total amount
+of human capital and a variety of intermediate goods.
+© Blackwell Publishers Ltd 2002
+TECHNOLOGY ADOPTION AND GROWTH 353
+Second,there exists an intermediate-goods sector,which supplies a variety of inputs
+to the final-good producers.The intermediate-goods sector consists of monopolistic
+producers of differentiated products.Firms producing intermediate goods will not be
+willing to produce under conditions of perfect competition because the production of
+intermediate goods requires manufacturing costs plus an up-front investment in R&D.
+In other words,an intermediate-goods producer can raise sufficient revenues to pay
+for production cost as well as for the cost of carrying out the necessary research for
+developing (or adopting) a design only by selling the input at a price with a mark-up
+on the margin

@@ -1,0 +1,101 @@
+Munich Personal RePEc Archive
+The effect of emigration and remittances
+on labour supply of the left-behind:
+Evidence from Nepal
+Sharma, Hari
+University of Waikato
+28 July 2020
+Online at https://mpra.ub.uni-muenchen.de/102091/
+MPRA Paper No. 102091, posted 03 Aug 2020 13:58 UTC
+August 2020
+The effect of emigration and remittances on labour supply
+of the left-behind: Evidence from Nepal
+Hari Sharma1
+Abstract
+Rapid increases in work-related emigration and subsequent inflows of remittances have raised policy
+concerns about impacts on labour supply in emigration-source countries. The growing literature in this
+area ignores spillover effects from emigration and remittances in one locality affecting outcomes in
+nearby localities. A two-wave panel of 500 localities in Nepal is used here, along with destination
+driven exogenous changes in predicted emigration rates, to identify impacts of emigration and
+remittances on labour supply. There is a positive impact on labour supply, but just for females. Also,
+emigration and remittances are associated with labour shifting out of agriculture as farm work is less
+preferred in remittance receiving households. While the spillover effect of emigration is as large as the
+direct effect, spillovers are limited to rural localities. Given the typical nature of rural labour markets,
+emigration-driven remittances help to overcome borrowing constraints and boost local activity that
+increases local wage rates and creates additional employment opportunities for the non-emigrants.
+Keywords: labour supply, emigration, spillovers, remittances, Nepal
+JEL Codes: D1, J22, O13, O15
+1 Contacts. Email: harryshr@gmail.com, Department of Economics, University of Waikato, New Zealand.
+Acknowledgements: I thank participants at the AASLE conference 2019 for useful comments and suggestions.
+1. Introduction
+Labour export to countries like India and MENA (Middle East and North Africa) region is an
+important source of livelihood in Nepal. The impacts of emigration and remittances are often
+linked with the poverty reduction achieved by Nepal and other countries (Acharya & Leon-
+Gonzalez, 2012; Acosta et al., 2008; Adams Jr & Page, 2005; Gupta et al., 2009; Lokshin et
+al., 2010). Yet little is known about how these changes affect the labour force participation of
+the left-behind. While there is a literature on general equilibrium and spillover effects of
+emigration (Marchiori et al., 2013; Weyerbrock, 1995), effects on labour supply are largely
+ignored. It is likely that emigration and the resulting non-labour income in the form of
+remittances not only affect the sending locality but also neighbouring localities if the labour
+markets or other markets are spatially interconnected (e.g. being either adjacent or connected
+by road networks). These spatial linkages can significantly shape livelihoods (Abbay &
+Rutten, 2016; Banerjee et al., 2020; Dillon et al., 2011; Gibson & Rozelle, 2003; Jacoby &
+Minten, 2009; Shrestha, 2020). Given this potential importance, this paper aims to identify
+the direct and spatial spillover effect of emigration on the labour supply of non-migrants.
+While there has been recent attention to this question, the extant studies are based on
+direct effects, often within the same household. For example, negative effects of emigration
+on labour supply of remaining male or female household members are found in Tajikistan
+(Justino & Shemyakina, 2012), Jamaica (Kim, 2007), Nicaragua (Funkhouser, 2006),
+Pakistan (Mughal & Makhlouf, 2013) and rural Mexico (López-Feldman & Escalona, 2017).
+These effects also show up in cross country studies (Chami et al., 2018). Similarly, Cabegin
+(2006), Funkhouser (2006) and Melkonyan and Grigorian (2012) have found upward shifts in
+reservation wages and change in occupation choice of the left-behind non-migrants. For
+Nepal, the similar studies by Lokshin and Glinskaya (2009), Phadera (2016), and Shrestha
+1
+(2017) all explore the effects of emigration on labour supply without considering any spatial
+spillovers.
+Yet spillover effects are commonly studied in other areas, including the information
+flows and innovation from foreign direct investment (FDI) on firms’ productivity growth and
+domestic industrial growth (Cainelli & Lupi, 2010; De Lucio et al., 2002; Henderson, 2003;
+Song & Son, 2019). While remittances are also a source of external finance for development,
+similar studies to identify spillover effects of emigration and remittances hardly exist. In
+order to fill this gap, this paper examines direct and spatial spillover effects of emigration,
+using different methods to consider ‘nearby’ localities, in terms of both straight-line and road
+distance. The need for such an analysis is because if emigration-driven development in one
+locality affect the outcomes in other locality, by ignoring spillover effect then the total impact
+of emigration on development in source areas is likely to be understated.
+The main results use geographic proximity based interconnectedness matrix (to
+capture the potential spillover effects), which is also most commonly used in the literature to
+show interconnectedness between localities or firms (Cainelli & Lupi, 2010; Song & Son,
+2019).2 However, the interconnectedness among localities is often not limited to geographic
+proximity but it also depends on the spatial pattern of roads or other transportation networks,
+the pattern of markets and so forth (Abbay & Rutten, 2016; Boussauw et al., 2012; Gibson et
+al., 2017). In the context of Nepal with the mountainous topography, where average elevation
+can range from anywhere between 700 to 6000 meters, the geographic distance between two
+localities may not always be an appropriate measure of interconnectedness. The travel time
+and travel cost to go from one ‘nearby’ locality to another vary considerably across the
+country and this variation may affect their interconnectedness. As highlighted by Shrestha
+2 Typically, geographic coordinates (latitude and longitude) of localities are used to draw a straight line distance,
+and localities that fall within some preset distance are defined as interconnected neighbours.
+2
+(2020), there are several reasons for this heterogeneity in interconnectedness. First, localities
+on a North-South axis are more connected via road than are localities that lie on an East-West
+axis. Second, the barriers to commute between geographically nearby localities are much
+higher and costlier in the hills and mountains than is the case in Nepal’s low land regions.
+Given the limitations of geographical proximity measures, this study also uses a road
+network based measure for interconnectedness. This reflects the critical impact of roads on
+livelihoods (Gibson & Rozelle, 2003; Shrestha, 2020). For this study, I consider localities
+interconnected if they are joined by a road link, with the nearest neighbour estimation
+approach used. For interconnected localities, emigration and remittances in locality may
+affect local wages and economic activity in the same locality and in nearby locality 𝑖.
+Likewise, there may be a shift in labour supply to engage in new economic activities𝑗 in both
+and , as a result of emigration from, and remittances into, locality i.3 There is also a general 𝑖
+equi𝑗librium effect of remittance as this additional source of income is generally spent in
+locally produced goods which helps in the reinvigoration of the local economy. Moreover,
+there is also a within-locality local multiplier. Emigration has a cross-household effect in
+which emigration from one household may affect the labour supply decision of other
+households in the same locality (Posso, 2012). Ignoring this effect may understate the
+impacts of emigration on non-migrant households.
+In order to study these issues, I use the 2008 National Labour Force Survey (NLFS-II)
+and the 2010 National Living Standard Survey (NLSS-III) 2010 to construct a two-period
+panel of 499 localities based on village average. An advantage of taking village
